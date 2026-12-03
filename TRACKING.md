@@ -1,4 +1,4 @@
-OpenSSL 4 Migration Status (2026-12-02)
+OpenSSL 4 Migration Status (2026-12-03)
 ========================================
 Total pending:  4
 Total done:     53 (93.0%)
