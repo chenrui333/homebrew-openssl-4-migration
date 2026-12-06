@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T15:48:15Z",
+  "generated_at": "2026-12-06T15:34:51Z",
   "repository": "Homebrew/homebrew-core",
-  "git_head": "61e56311bea4280a558eba021b3ff4e0aa427c2c",
+  "git_head": "5a77cf7fd1e4794d983e050064b87a444524a2cc",
   "tracking_issue": "Homebrew/homebrew-core#278366",
   "staging_branch": "openssl-4-migration-staging",
   "staged_depths": {
@@ -60,7 +60,7 @@
       "gstreamer"
     ]
   },
-  "formula_count": 718,
+  "formula_count": 719,
   "formulae": [
     {
       "name": "apr-util",
@@ -392,6 +392,7 @@
         "aptos",
         "argyll-cms",
         "aria2",
+        "arti",
         "arturo",
         "asm-lsp",
         "asuka",
@@ -1678,6 +1679,7 @@
         "apt",
         "aptos",
         "aria2",
+        "arti",
         "arturo",
         "asm-lsp",
         "asuka",
@@ -3299,6 +3301,7 @@
         "aoe",
         "apkeep",
         "aptos",
+        "arti",
         "asm-lsp",
         "asuka",
         "atuin",
@@ -3509,6 +3512,7 @@
         "apkeep",
         "apt",
         "aptos",
+        "arti",
         "arturo",
         "asm-lsp",
         "asuka",
@@ -4724,6 +4728,7 @@
         "apkeep",
         "apt",
         "aptos",
+        "arti",
         "arturo",
         "asm-lsp",
         "asuka",
@@ -5342,6 +5347,7 @@
         "apt",
         "aptos",
         "argyll-cms",
+        "arti",
         "arturo",
         "asm-lsp",
         "asuka",
@@ -6509,6 +6515,37 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "libssh2"
+      ],
+      "transitive_openssl_formula_dependents": []
+    },
+    {
+      "name": "arti",
+      "path": "Formula/a/arti.rb",
+      "openssl_dependency": "openssl@4",
+      "homepage": "https://gitlab.torproject.org/tpo/core/arti",
+      "source_url": "https://gitlab.torproject.org/tpo/core/arti/-/archive/arti-v2.9.0/arti-arti-v2.9.0.tar.gz",
+      "head_url": "https://gitlab.torproject.org/tpo/core/arti.git",
+      "upstream_provider": "gitlab",
+      "upstream_repo": "gitlab.torproject.org/tpo/core/arti",
+      "depth": null,
+      "target_branch": "main",
+      "staging_required_by": [],
+      "dependencies": [
+        "pkgconf",
+        "rust",
+        "xz",
+        "openssl@4"
+      ],
+      "openssl_formula_dependencies": [
+        "rust"
+      ],
+      "openssl_formula_dependents": [],
+      "transitive_openssl_formula_dependencies": [
+        "cmake",
+        "libgit2",
+        "libssh2",
+        "python@3.15",
+        "rust"
       ],
       "transitive_openssl_formula_dependents": []
     },
@@ -7689,7 +7726,7 @@
       "path": "Formula/c/cargo-update.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/nabijaczleweli/cargo-update",
-      "source_url": "https://github.com/nabijaczleweli/cargo-update/archive/refs/tags/v22.1.1.tar.gz",
+      "source_url": "https://github.com/nabijaczleweli/cargo-update/archive/refs/tags/v22.1.6.tar.gz",
       "head_url": "https://github.com/nabijaczleweli/cargo-update.git",
       "upstream_provider": "github",
       "upstream_repo": "nabijaczleweli/cargo-update",
@@ -8489,7 +8526,7 @@
       "path": "Formula/c/cpp-httplib.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://yhirose.github.io/cpp-httplib/",
-      "source_url": "https://github.com/yhirose/cpp-httplib/archive/refs/tags/v0.69.0.tar.gz",
+      "source_url": "https://github.com/yhirose/cpp-httplib/archive/refs/tags/v0.70.0.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "yhirose/cpp-httplib",
       "depth": null,
@@ -11204,8 +11241,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "net-snmp",
-        "python@3.15",
-        "riemann-client"
+        "python@3.15"
       ],
       "transitive_openssl_formula_dependents": []
     },
@@ -11460,7 +11496,7 @@
       "path": "Formula/g/gensio.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/cminyard/gensio",
-      "source_url": "https://github.com/cminyard/gensio/releases/download/v3.0.4/gensio-3.0.4.tar.gz",
+      "source_url": "https://github.com/cminyard/gensio/releases/download/v3.0.5/gensio-3.0.5.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "cminyard/gensio",
       "depth": null,
@@ -12494,7 +12530,7 @@
       "path": "Formula/h/hf.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://huggingface.co/docs/huggingface_hub/guides/cli",
-      "source_url": "https://files.pythonhosted.org/packages/75/2a/b00ccb0cb53e46f2d1fef791bab4daefcdea5ec8deae478efee52a67b988/huggingface_hub-2.5.0.tar.gz",
+      "source_url": "https://files.pythonhosted.org/packages/9a/b4/9d87161553cb75dcb73febe30cea671184d19270fed18ed45508f4a0f8fe/huggingface_hub-2.6.0.tar.gz",
       "head_url": "https://github.com/huggingface/huggingface_hub.git",
       "upstream_provider": "github",
       "upstream_repo": "huggingface/huggingface_hub",
@@ -16226,7 +16262,7 @@
       "path": "Formula/m/mise.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://mise.jdx.dev/",
-      "source_url": "https://github.com/jdx/mise/archive/refs/tags/v2026.12.3.tar.gz",
+      "source_url": "https://github.com/jdx/mise/archive/refs/tags/v2026.12.4.tar.gz",
       "head_url": "https://github.com/jdx/mise.git",
       "upstream_provider": "github",
       "upstream_repo": "jdx/mise",
@@ -21759,7 +21795,6 @@
         "python@3.15"
       ],
       "transitive_openssl_formula_dependents": [
-        "freeradius-server",
         "syslog-ng"
       ]
     },
@@ -25228,7 +25263,7 @@
       "path": "Formula/t/trealla-prolog.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/trealla-prolog/trealla-prolog",
-      "source_url": "https://github.com/trealla-prolog/trealla-prolog/archive/refs/tags/v4.0.2.tar.gz",
+      "source_url": "https://github.com/trealla-prolog/trealla-prolog/archive/refs/tags/v4.0.8.tar.gz",
       "head_url": "https://github.com/trealla-prolog/trealla-prolog.git",
       "upstream_provider": "github",
       "upstream_repo": "trealla-prolog/trealla-prolog",
