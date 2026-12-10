@@ -1,4 +1,4 @@
-# OpenSSL 4 Migration Audit (2026-12-09)
+# OpenSSL 4 Migration Audit (2026-12-10)
 
 Tracking issue: Homebrew/homebrew-core#278366
 
