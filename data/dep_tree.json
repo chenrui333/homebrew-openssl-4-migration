@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T23:20:08Z",
+  "generated_at": "2026-12-12T22:00:23Z",
   "repository": "Homebrew/homebrew-core",
-  "git_head": "cd7e5643e75d210a4c92ee3b8eb37fd9023e353d",
+  "git_head": "430708547e5cc992f04a4b03f3acc8c4cfbe5eb0",
   "tracking_issue": "Homebrew/homebrew-core#278366",
   "staging_branch": "openssl-4-migration-staging",
   "staged_depths": {
@@ -60,7 +60,7 @@
       "gstreamer"
     ]
   },
-  "formula_count": 720,
+  "formula_count": 719,
   "formulae": [
     {
       "name": "apr-util",
@@ -190,7 +190,6 @@
         "civetweb",
         "clamav",
         "clickhouse-cpp",
-        "clickhouse-odbc",
         "clipboard",
         "cnats",
         "colmap",
@@ -442,7 +441,6 @@
         "clamav",
         "click",
         "clickhouse-cpp",
-        "clickhouse-odbc",
         "clipboard",
         "cnats",
         "code-cli",
@@ -1409,7 +1407,6 @@
         "adios2",
         "aoe",
         "arturo",
-        "clickhouse-odbc",
         "cnats",
         "colmap",
         "coturn",
@@ -2805,7 +2802,6 @@
         "libevent"
       ],
       "openssl_formula_dependents": [
-        "clickhouse-odbc",
         "fbthrift",
         "fizz",
         "mvfst",
@@ -2818,7 +2814,6 @@
         "libevent"
       ],
       "transitive_openssl_formula_dependents": [
-        "clickhouse-odbc",
         "fbthrift",
         "fizz",
         "mvfst",
@@ -5822,7 +5817,7 @@
       "path": "Formula/s/s2n.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://aws.github.io/s2n-tls/usage-guide/",
-      "source_url": "https://github.com/aws/s2n-tls/archive/refs/tags/v1.7.15.tar.gz",
+      "source_url": "https://github.com/aws/s2n-tls/archive/refs/tags/v1.7.16.tar.gz",
       "head_url": "https://github.com/aws/s2n-tls.git",
       "upstream_provider": "github",
       "upstream_repo": "aws/s2n-tls",
@@ -6253,7 +6248,7 @@
       "path": "Formula/a/aoe.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/agent-of-empires/agent-of-empires",
-      "source_url": "https://github.com/agent-of-empires/agent-of-empires/archive/refs/tags/v1.26.0.tar.gz",
+      "source_url": "https://github.com/agent-of-empires/agent-of-empires/archive/refs/tags/v1.28.0.tar.gz",
       "head_url": "https://github.com/agent-of-empires/agent-of-empires.git",
       "upstream_provider": "github",
       "upstream_repo": "agent-of-empires/agent-of-empires",
@@ -6675,7 +6670,7 @@
       "path": "Formula/a/atuin.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://atuin.sh/",
-      "source_url": "https://github.com/atuinsh/atuin/releases/download/v18.27.0/source.tar.gz",
+      "source_url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/source.tar.gz",
       "head_url": "https://github.com/atuinsh/atuin.git",
       "upstream_provider": "github",
       "upstream_repo": "atuinsh/atuin",
@@ -6706,7 +6701,7 @@
       "path": "Formula/a/atuin-server.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://atuin.sh",
-      "source_url": "https://github.com/atuinsh/atuin/releases/download/v18.27.0/source.tar.gz",
+      "source_url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/source.tar.gz",
       "head_url": "https://github.com/atuinsh/atuin.git",
       "upstream_provider": "github",
       "upstream_repo": "atuinsh/atuin",
@@ -7366,7 +7361,7 @@
       "path": "Formula/c/c2patool.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://contentauthenticity.org",
-      "source_url": "https://github.com/contentauth/c2patool/archive/refs/tags/v0.29.0.tar.gz",
+      "source_url": "https://github.com/contentauth/c2patool/archive/refs/tags/v0.29.1.tar.gz",
       "head_url": "https://github.com/contentauth/c2patool.git",
       "upstream_provider": "github",
       "upstream_repo": "contentauth/c2patool",
@@ -8110,40 +8105,6 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake"
-      ],
-      "transitive_openssl_formula_dependents": []
-    },
-    {
-      "name": "clickhouse-odbc",
-      "path": "Formula/c/clickhouse-odbc.rb",
-      "openssl_dependency": "openssl@4",
-      "homepage": "https://clickhouse.com",
-      "source_url": "https://github.com/ClickHouse/clickhouse-odbc/archive/refs/tags/v1.5.5.20260810.tar.gz",
-      "head_url": "https://github.com/ClickHouse/clickhouse-odbc.git",
-      "upstream_provider": "github",
-      "upstream_repo": "ClickHouse/clickhouse-odbc",
-      "depth": null,
-      "target_branch": "main",
-      "staging_required_by": [],
-      "dependencies": [
-        "cmake",
-        "folly",
-        "icu4c@79",
-        "openssl@4",
-        "poco",
-        "unixodbc"
-      ],
-      "openssl_formula_dependencies": [
-        "cmake",
-        "folly",
-        "poco"
-      ],
-      "openssl_formula_dependents": [],
-      "transitive_openssl_formula_dependencies": [
-        "cmake",
-        "folly",
-        "libevent",
-        "poco"
       ],
       "transitive_openssl_formula_dependents": []
     },
@@ -10293,6 +10254,7 @@
         "openssl@4",
         "protobuf",
         "brotli",
+        "libunwind",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -13347,7 +13309,7 @@
       "path": "Formula/j/jcode.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://jcode.sh",
-      "source_url": "https://github.com/1jehuang/jcode/archive/refs/tags/v1.6.0.tar.gz",
+      "source_url": "https://github.com/1jehuang/jcode/archive/refs/tags/v1.7.0.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "1jehuang/jcode",
       "depth": null,
@@ -14693,7 +14655,7 @@
       "path": "Formula/lib/liboqs.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://openquantumsafe.org/",
-      "source_url": "https://github.com/open-quantum-safe/liboqs/archive/refs/tags/0.16.0.tar.gz",
+      "source_url": "https://github.com/open-quantum-safe/liboqs/archive/refs/tags/0.17.0.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "open-quantum-safe/liboqs",
       "depth": null,
@@ -16050,7 +16012,7 @@
       "path": "Formula/m/memex.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/nicosuave/memex",
-      "source_url": "https://github.com/nicosuave/memex/archive/refs/tags/v0.37.0.tar.gz",
+      "source_url": "https://github.com/nicosuave/memex/archive/refs/tags/v0.39.0.tar.gz",
       "head_url": "https://github.com/nicosuave/memex.git",
       "upstream_provider": "github",
       "upstream_repo": "nicosuave/memex",
@@ -16317,7 +16279,7 @@
       "path": "Formula/m/mise.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://mise.jdx.dev/",
-      "source_url": "https://github.com/jdx/mise/archive/refs/tags/v2026.12.6.tar.gz",
+      "source_url": "https://github.com/jdx/mise/archive/refs/tags/v2026.12.7.tar.gz",
       "head_url": "https://github.com/jdx/mise.git",
       "upstream_provider": "github",
       "upstream_repo": "jdx/mise",
@@ -16469,7 +16431,7 @@
       "path": "Formula/m/monetdb.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.monetdb.org/",
-      "source_url": "https://www.monetdb.org/downloads/sources/Dec2025-SP4/MonetDB-11.55.9.tar.xz",
+      "source_url": "https://www.monetdb.org/downloads/sources/Dec2025-SP5/MonetDB-11.55.11.tar.xz",
       "head_url": "https://www.monetdb.org/hg/MonetDB",
       "upstream_provider": "other",
       "depth": null,
@@ -16479,6 +16441,7 @@
         "bison",
         "cmake",
         "pkgconf",
+        "libxml2",
         "lz4",
         "openssl@4",
         "pcre2",
@@ -17521,6 +17484,7 @@
         "pkgconf",
         "rust",
         "abseil",
+        "brotli",
         "dlib",
         "json-c",
         "libuv",
@@ -17533,7 +17497,6 @@
         "zstd",
         "bison",
         "flex",
-        "brotli",
         "elfutils",
         "freeipmi",
         "libcap",
@@ -17701,7 +17664,7 @@
       "path": "Formula/n/nmail.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/d99kris/nmail",
-      "source_url": "https://github.com/d99kris/nmail/archive/refs/tags/v5.17.26.tar.gz",
+      "source_url": "https://github.com/d99kris/nmail/archive/refs/tags/v5.18.25.tar.gz",
       "head_url": "https://github.com/d99kris/nmail.git",
       "upstream_provider": "github",
       "upstream_repo": "d99kris/nmail",
@@ -17795,7 +17758,7 @@
       "path": "Formula/n/node-build.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/nodenv/node-build",
-      "source_url": "https://github.com/nodenv/node-build/archive/refs/tags/v5.7.0.tar.gz",
+      "source_url": "https://github.com/nodenv/node-build/archive/refs/tags/v5.8.3.tar.gz",
       "head_url": "https://github.com/nodenv/node-build.git",
       "upstream_provider": "github",
       "upstream_repo": "nodenv/node-build",
@@ -18812,7 +18775,7 @@
       "path": "Formula/o/ortp.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://linphone.org/",
-      "source_url": "https://gitlab.linphone.org/BC/public/linphone-sdk/-/archive/5.5.47/linphone-sdk-5.5.47.tar.bz2",
+      "source_url": "https://gitlab.linphone.org/BC/public/linphone-sdk/-/archive/5.5.48/linphone-sdk-5.5.48.tar.bz2",
       "head_url": "https://gitlab.linphone.org/BC/public/linphone-sdk.git",
       "upstream_provider": "gitlab",
       "upstream_repo": "gitlab.linphone.org/BC/public/linphone-sdk",
@@ -20177,15 +20140,11 @@
       "openssl_formula_dependencies": [
         "cmake"
       ],
-      "openssl_formula_dependents": [
-        "clickhouse-odbc"
-      ],
+      "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake"
       ],
-      "transitive_openssl_formula_dependents": [
-        "clickhouse-odbc"
-      ]
+      "transitive_openssl_formula_dependents": []
     },
     {
       "name": "podofo",
@@ -20455,7 +20414,7 @@
       "path": "Formula/p/proto.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://moonrepo.dev/proto",
-      "source_url": "https://github.com/moonrepo/proto/archive/refs/tags/v0.64.2.tar.gz",
+      "source_url": "https://github.com/moonrepo/proto/archive/refs/tags/v0.65.0.tar.gz",
       "head_url": "https://github.com/moonrepo/proto.git",
       "upstream_provider": "github",
       "upstream_repo": "moonrepo/proto",
@@ -20515,7 +20474,7 @@
       "path": "Formula/p/prowler.rb",
       "openssl_dependency": "openssl@3",
       "homepage": "https://prowler.com/",
-      "source_url": "https://files.pythonhosted.org/packages/13/c6/e91393a157aef22e08f41cba3572fd4a6a04789dd0456141fc8f0fa256cf/prowler-5.54.0.tar.gz",
+      "source_url": "https://files.pythonhosted.org/packages/29/44/73229f5605eedc6d730281e0219fb341fd21c428df74cfa482c9281c21de/prowler-5.55.0.tar.gz",
       "head_url": "https://github.com/prowler-cloud/prowler.git",
       "upstream_provider": "github",
       "upstream_repo": "prowler-cloud/prowler",
@@ -22080,7 +22039,7 @@
       "path": "Formula/r/rpm.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://rpm.org/",
-      "source_url": "https://github.com/rpm-software-management/rpm/releases/download/rpm-6.1.0-release/rpm-6.1.0.tar.bz2",
+      "source_url": "https://github.com/rpm-software-management/rpm/releases/download/rpm-6.1.1-release/rpm-6.1.1.tar.bz2",
       "head_url": "https://github.com/rpm-software-management/rpm.git",
       "upstream_provider": "github",
       "upstream_repo": "rpm-software-management/rpm",
@@ -24129,9 +24088,9 @@
     {
       "name": "ssldump",
       "path": "Formula/s/ssldump.rb",
-      "openssl_dependency": "openssl@3",
+      "openssl_dependency": "openssl@4",
       "homepage": "https://adulau.github.io/ssldump/",
-      "source_url": "https://github.com/adulau/ssldump/archive/refs/tags/v1.9.tar.gz",
+      "source_url": "https://github.com/adulau/ssldump/archive/refs/tags/v2.0.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "adulau/ssldump",
       "depth": null,
@@ -24142,7 +24101,7 @@
         "json-c",
         "libnet",
         "libpcap",
-        "openssl@3"
+        "openssl@4"
       ],
       "openssl_formula_dependencies": [
         "cmake"
@@ -24465,7 +24424,7 @@
       "path": "Formula/s/syslog-ng.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.syslog-ng.com",
-      "source_url": "https://github.com/syslog-ng/syslog-ng/releases/download/syslog-ng-4.13.0/syslog-ng-4.13.0.tar.gz",
+      "source_url": "https://github.com/syslog-ng/syslog-ng/releases/download/syslog-ng-4.13.1/syslog-ng-4.13.1.tar.gz",
       "head_url": "https://github.com/syslog-ng/syslog-ng.git",
       "upstream_provider": "github",
       "upstream_repo": "syslog-ng/syslog-ng",
@@ -24499,6 +24458,7 @@
         "automake",
         "libtool",
         "gettext",
+        "libcap",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -25007,7 +24967,7 @@
       "path": "Formula/t/threatdeck.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://threatdeck.io/",
-      "source_url": "https://github.com/gripebomb/ThreatDeck/archive/refs/tags/v0.6.0.tar.gz",
+      "source_url": "https://github.com/gripebomb/ThreatDeck/archive/refs/tags/v0.7.0.tar.gz",
       "head_url": "https://github.com/gripebomb/ThreatDeck.git",
       "upstream_provider": "github",
       "upstream_repo": "gripebomb/ThreatDeck",
@@ -25318,7 +25278,7 @@
       "path": "Formula/t/trealla-prolog.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/trealla-prolog/trealla-prolog",
-      "source_url": "https://github.com/trealla-prolog/trealla-prolog/archive/refs/tags/v4.0.38.tar.gz",
+      "source_url": "https://github.com/trealla-prolog/trealla-prolog/archive/refs/tags/v4.0.42.tar.gz",
       "head_url": "https://github.com/trealla-prolog/trealla-prolog.git",
       "upstream_provider": "github",
       "upstream_repo": "trealla-prolog/trealla-prolog",
@@ -25588,7 +25548,7 @@
       "path": "Formula/u/uftp.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://uftp-multicast.sourceforge.net/",
-      "source_url": "https://downloads.sourceforge.net/project/uftp-multicast/source-tar/uftp-5.0.4.tar.gz",
+      "source_url": "https://downloads.sourceforge.net/project/uftp-multicast/source-tar/uftp-5.0.5.tar.gz",
       "upstream_provider": "other",
       "depth": null,
       "target_branch": "main",
@@ -25743,7 +25703,7 @@
       "path": "Formula/v/varnish.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.varnish-cache.org/",
-      "source_url": "https://github.com/varnish/varnish/releases/download/varnish-9.1.0/varnish-9.1.0.tar.gz",
+      "source_url": "https://github.com/varnish/varnish/releases/download/varnish-9.1.1/varnish-9.1.1.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "varnish/varnish",
       "depth": null,
@@ -25957,7 +25917,7 @@
       "path": "Formula/v/vtcode.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://vinhnx.github.io",
-      "source_url": "https://static.crates.io/crates/vtcode/vtcode-0.189.0.crate",
+      "source_url": "https://static.crates.io/crates/vtcode/vtcode-0.189.2.crate",
       "head_url": "https://github.com/vinhnx/vtcode.git",
       "upstream_provider": "github",
       "upstream_repo": "vinhnx/vtcode",
