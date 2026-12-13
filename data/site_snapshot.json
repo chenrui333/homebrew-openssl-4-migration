@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:00:23Z",
+  "generated_at": "2026-12-13T21:28:13Z",
   "repository": "Homebrew/homebrew-core",
   "tracking_issue": "Homebrew/homebrew-core#278366",
   "target_branch": "openssl-4-migration-staging",
@@ -283,7 +283,7 @@
       "live_status": "DONE",
       "depth": 0,
       "group_label": "Batch 0 — Roots",
-      "impact_count": 74,
+      "impact_count": 73,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -358,7 +358,7 @@
       "live_status": "DONE",
       "depth": 0,
       "group_label": "Batch 0 — Roots",
-      "impact_count": 62,
+      "impact_count": 61,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -398,7 +398,7 @@
       "live_status": "DONE",
       "depth": 0,
       "group_label": "Batch 0 — Roots",
-      "impact_count": 27,
+      "impact_count": 26,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -420,41 +420,6 @@
       "issues": [],
       "flags": {
         "current_gate": true,
-        "ready": false,
-        "draft": false,
-        "ci_blocked": false,
-        "base_mismatch": false,
-        "missing_pr": false,
-        "upstream_blocked": false
-      }
-    },
-    {
-      "name": "pulseaudio",
-      "live_status": "DONE",
-      "depth": 1,
-      "group_label": "Batch 1",
-      "impact_count": 22,
-      "target_branch": "openssl-4-migration-staging",
-      "pr": {
-        "number": 0,
-        "url": "",
-        "base": "",
-        "is_draft": false,
-        "merge_state": "",
-        "updated_at": ""
-      },
-      "readiness": [
-        "done"
-      ],
-      "next_action": "Done",
-      "upstream": {
-        "provider": "gitlab",
-        "repo": "gitlab.freedesktop.org/pulseaudio/pulseaudio",
-        "url": "https://gitlab.freedesktop.org/pulseaudio/pulseaudio"
-      },
-      "issues": [],
-      "flags": {
-        "current_gate": false,
         "ready": false,
         "draft": false,
         "ci_blocked": false,
@@ -504,11 +469,46 @@
       }
     },
     {
+      "name": "pulseaudio",
+      "live_status": "DONE",
+      "depth": 1,
+      "group_label": "Batch 1",
+      "impact_count": 21,
+      "target_branch": "openssl-4-migration-staging",
+      "pr": {
+        "number": 0,
+        "url": "",
+        "base": "",
+        "is_draft": false,
+        "merge_state": "",
+        "updated_at": ""
+      },
+      "readiness": [
+        "done"
+      ],
+      "next_action": "Done",
+      "upstream": {
+        "provider": "gitlab",
+        "repo": "gitlab.freedesktop.org/pulseaudio/pulseaudio",
+        "url": "https://gitlab.freedesktop.org/pulseaudio/pulseaudio"
+      },
+      "issues": [],
+      "flags": {
+        "current_gate": false,
+        "ready": false,
+        "draft": false,
+        "ci_blocked": false,
+        "base_mismatch": false,
+        "missing_pr": false,
+        "upstream_blocked": false
+      }
+    },
+    {
       "name": "ruby",
       "live_status": "DONE",
       "depth": 2,
       "group_label": "Batch 2",
-      "impact_count": 21,
+      "impact_count": 20,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -628,7 +628,7 @@
       "live_status": "DONE",
       "depth": null,
       "group_label": "Staging closure",
-      "impact_count": 19,
+      "impact_count": 18,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -741,7 +741,7 @@
       "live_status": "DONE",
       "depth": 1,
       "group_label": "Batch 1",
-      "impact_count": 13,
+      "impact_count": 12,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -1236,121 +1236,6 @@
       }
     },
     {
-      "name": "rtmpdump",
-      "live_status": "DONE",
-      "depth": null,
-      "group_label": "Staging closure",
-      "impact_count": 6,
-      "target_branch": "openssl-4-migration-staging",
-      "pr": {
-        "number": 0,
-        "url": "",
-        "base": "",
-        "is_draft": false,
-        "merge_state": "",
-        "updated_at": ""
-      },
-      "readiness": [
-        "done"
-      ],
-      "next_action": "Done",
-      "upstream": {
-        "provider": "other",
-        "repo": "",
-        "url": ""
-      },
-      "issues": [],
-      "flags": {
-        "current_gate": false,
-        "ready": false,
-        "draft": false,
-        "ci_blocked": false,
-        "base_mismatch": false,
-        "missing_pr": false,
-        "upstream_blocked": false
-      }
-    },
-    {
-      "name": "srt",
-      "live_status": "DONE",
-      "depth": 0,
-      "group_label": "Batch 0 — Roots",
-      "impact_count": 6,
-      "target_branch": "openssl-4-migration-staging",
-      "pr": {
-        "number": 0,
-        "url": "",
-        "base": "",
-        "is_draft": false,
-        "merge_state": "",
-        "updated_at": ""
-      },
-      "readiness": [
-        "done"
-      ],
-      "next_action": "Done",
-      "upstream": {
-        "provider": "github",
-        "repo": "Haivision/srt",
-        "url": "https://github.com/Haivision/srt"
-      },
-      "issues": [
-        {
-          "label": "search",
-          "url": "https://github.com/search?q=repo%3AHaivision%2Fsrt+%22OpenSSL+4%22\u0026type=issues"
-        }
-      ],
-      "flags": {
-        "current_gate": true,
-        "ready": false,
-        "draft": false,
-        "ci_blocked": false,
-        "base_mismatch": false,
-        "missing_pr": false,
-        "upstream_blocked": false
-      }
-    },
-    {
-      "name": "srtp",
-      "live_status": "DONE",
-      "depth": null,
-      "group_label": "Staging closure",
-      "impact_count": 6,
-      "target_branch": "openssl-4-migration-staging",
-      "pr": {
-        "number": 0,
-        "url": "",
-        "base": "",
-        "is_draft": false,
-        "merge_state": "",
-        "updated_at": ""
-      },
-      "readiness": [
-        "done"
-      ],
-      "next_action": "Done",
-      "upstream": {
-        "provider": "github",
-        "repo": "cisco/libsrtp",
-        "url": "https://github.com/cisco/libsrtp"
-      },
-      "issues": [
-        {
-          "label": "search",
-          "url": "https://github.com/search?q=repo%3Acisco%2Flibsrtp+%22OpenSSL+4%22\u0026type=issues"
-        }
-      ],
-      "flags": {
-        "current_gate": false,
-        "ready": false,
-        "draft": false,
-        "ci_blocked": false,
-        "base_mismatch": false,
-        "missing_pr": false,
-        "upstream_blocked": false
-      }
-    },
-    {
       "name": "aws-c-cal",
       "live_status": "DONE",
       "depth": null,
@@ -1471,41 +1356,6 @@
       }
     },
     {
-      "name": "libshout",
-      "live_status": "DONE",
-      "depth": null,
-      "group_label": "Staging closure",
-      "impact_count": 5,
-      "target_branch": "openssl-4-migration-staging",
-      "pr": {
-        "number": 0,
-        "url": "",
-        "base": "",
-        "is_draft": false,
-        "merge_state": "",
-        "updated_at": ""
-      },
-      "readiness": [
-        "done"
-      ],
-      "next_action": "Done",
-      "upstream": {
-        "provider": "other",
-        "repo": "",
-        "url": ""
-      },
-      "issues": [],
-      "flags": {
-        "current_gate": false,
-        "ready": false,
-        "draft": false,
-        "ci_blocked": false,
-        "base_mismatch": false,
-        "missing_pr": false,
-        "upstream_blocked": false
-      }
-    },
-    {
       "name": "libssh",
       "live_status": "DONE",
       "depth": 0,
@@ -1532,6 +1382,41 @@
       "issues": [],
       "flags": {
         "current_gate": true,
+        "ready": false,
+        "draft": false,
+        "ci_blocked": false,
+        "base_mismatch": false,
+        "missing_pr": false,
+        "upstream_blocked": false
+      }
+    },
+    {
+      "name": "rtmpdump",
+      "live_status": "DONE",
+      "depth": null,
+      "group_label": "Staging closure",
+      "impact_count": 5,
+      "target_branch": "openssl-4-migration-staging",
+      "pr": {
+        "number": 0,
+        "url": "",
+        "base": "",
+        "is_draft": false,
+        "merge_state": "",
+        "updated_at": ""
+      },
+      "readiness": [
+        "done"
+      ],
+      "next_action": "Done",
+      "upstream": {
+        "provider": "other",
+        "repo": "",
+        "url": ""
+      },
+      "issues": [],
+      "flags": {
+        "current_gate": false,
         "ready": false,
         "draft": false,
         "ci_blocked": false,
@@ -1581,6 +1466,86 @@
         "base_mismatch": false,
         "missing_pr": false,
         "upstream_blocked": true
+      }
+    },
+    {
+      "name": "srt",
+      "live_status": "DONE",
+      "depth": 0,
+      "group_label": "Batch 0 — Roots",
+      "impact_count": 5,
+      "target_branch": "openssl-4-migration-staging",
+      "pr": {
+        "number": 0,
+        "url": "",
+        "base": "",
+        "is_draft": false,
+        "merge_state": "",
+        "updated_at": ""
+      },
+      "readiness": [
+        "done"
+      ],
+      "next_action": "Done",
+      "upstream": {
+        "provider": "github",
+        "repo": "Haivision/srt",
+        "url": "https://github.com/Haivision/srt"
+      },
+      "issues": [
+        {
+          "label": "search",
+          "url": "https://github.com/search?q=repo%3AHaivision%2Fsrt+%22OpenSSL+4%22\u0026type=issues"
+        }
+      ],
+      "flags": {
+        "current_gate": true,
+        "ready": false,
+        "draft": false,
+        "ci_blocked": false,
+        "base_mismatch": false,
+        "missing_pr": false,
+        "upstream_blocked": false
+      }
+    },
+    {
+      "name": "srtp",
+      "live_status": "DONE",
+      "depth": null,
+      "group_label": "Staging closure",
+      "impact_count": 5,
+      "target_branch": "openssl-4-migration-staging",
+      "pr": {
+        "number": 0,
+        "url": "",
+        "base": "",
+        "is_draft": false,
+        "merge_state": "",
+        "updated_at": ""
+      },
+      "readiness": [
+        "done"
+      ],
+      "next_action": "Done",
+      "upstream": {
+        "provider": "github",
+        "repo": "cisco/libsrtp",
+        "url": "https://github.com/cisco/libsrtp"
+      },
+      "issues": [
+        {
+          "label": "search",
+          "url": "https://github.com/search?q=repo%3Acisco%2Flibsrtp+%22OpenSSL+4%22\u0026type=issues"
+        }
+      ],
+      "flags": {
+        "current_gate": false,
+        "ready": false,
+        "draft": false,
+        "ci_blocked": false,
+        "base_mismatch": false,
+        "missing_pr": false,
+        "upstream_blocked": false
       }
     },
     {
@@ -1664,10 +1629,10 @@
       }
     },
     {
-      "name": "gstreamer",
+      "name": "libshout",
       "live_status": "DONE",
-      "depth": 3,
-      "group_label": "Batch 3",
+      "depth": null,
+      "group_label": "Staging closure",
       "impact_count": 4,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
@@ -1683,9 +1648,9 @@
       ],
       "next_action": "Done",
       "upstream": {
-        "provider": "gitlab",
-        "repo": "gitlab.freedesktop.org/gstreamer/gstreamer",
-        "url": "https://gitlab.freedesktop.org/gstreamer/gstreamer"
+        "provider": "other",
+        "repo": "",
+        "url": ""
       },
       "issues": [],
       "flags": {
@@ -1721,6 +1686,41 @@
         "provider": "gitlab",
         "repo": "gitlab.isc.org/isc-projects/bind9",
         "url": "https://gitlab.isc.org/isc-projects/bind9"
+      },
+      "issues": [],
+      "flags": {
+        "current_gate": false,
+        "ready": false,
+        "draft": false,
+        "ci_blocked": false,
+        "base_mismatch": false,
+        "missing_pr": false,
+        "upstream_blocked": false
+      }
+    },
+    {
+      "name": "gstreamer",
+      "live_status": "DONE",
+      "depth": 3,
+      "group_label": "Batch 3",
+      "impact_count": 3,
+      "target_branch": "openssl-4-migration-staging",
+      "pr": {
+        "number": 0,
+        "url": "",
+        "base": "",
+        "is_draft": false,
+        "merge_state": "",
+        "updated_at": ""
+      },
+      "readiness": [
+        "done"
+      ],
+      "next_action": "Done",
+      "upstream": {
+        "provider": "gitlab",
+        "repo": "gitlab.freedesktop.org/gstreamer/gstreamer",
+        "url": "https://gitlab.freedesktop.org/gstreamer/gstreamer"
       },
       "issues": [],
       "flags": {

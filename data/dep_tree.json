@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T22:00:23Z",
+  "generated_at": "2026-12-13T21:28:13Z",
   "repository": "Homebrew/homebrew-core",
-  "git_head": "430708547e5cc992f04a4b03f3acc8c4cfbe5eb0",
+  "git_head": "109658f6e9d37a6352cae0740dcb240526c3b81e",
   "tracking_issue": "Homebrew/homebrew-core#278366",
   "staging_branch": "openssl-4-migration-staging",
   "staged_depths": {
@@ -392,7 +392,6 @@
         "argyll-cms",
         "aria2",
         "arti",
-        "arturo",
         "asm-lsp",
         "asuka",
         "atuin",
@@ -664,6 +663,7 @@
         "llama.cpp",
         "llgo",
         "luvit",
+        "lux-cli",
         "lynx",
         "magika",
         "mailcatcher",
@@ -1098,7 +1098,7 @@
       "path": "Formula/f/freetds.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.freetds.org/",
-      "source_url": "https://www.freetds.org/files/stable/freetds-1.6.3.tar.bz2",
+      "source_url": "https://www.freetds.org/files/stable/freetds-1.6.4.tar.bz2",
       "head_url": "https://github.com/FreeTDS/freetds.git",
       "upstream_provider": "github",
       "upstream_repo": "FreeTDS/freetds",
@@ -1275,7 +1275,6 @@
       "transitive_openssl_formula_dependents": [
         "alpine",
         "ansible@10",
-        "arturo",
         "cfengine",
         "citus",
         "coturn",
@@ -1406,7 +1405,6 @@
       "transitive_openssl_formula_dependents": [
         "adios2",
         "aoe",
-        "arturo",
         "cnats",
         "colmap",
         "coturn",
@@ -1654,6 +1652,7 @@
         "libgit2",
         "libgit2@1.7",
         "libgit2@1.8",
+        "lux-cli",
         "nmap",
         "pgbackrest",
         "projectable",
@@ -1678,7 +1677,6 @@
         "aptos",
         "aria2",
         "arti",
-        "arturo",
         "asm-lsp",
         "asuka",
         "atuin",
@@ -1808,6 +1806,7 @@
         "librefang",
         "librespot",
         "llama.cpp",
+        "lux-cli",
         "magika",
         "mailcatcher",
         "mapnik",
@@ -2219,7 +2218,6 @@
       ],
       "transitive_openssl_formula_dependents": [
         "adios2",
-        "arturo",
         "bbot",
         "bittensor",
         "btcli",
@@ -2278,7 +2276,6 @@
         "cmake"
       ],
       "transitive_openssl_formula_dependents": [
-        "arturo",
         "efl",
         "gstreamer",
         "spice-gtk",
@@ -2369,7 +2366,6 @@
         "adios2",
         "apt",
         "aptos",
-        "arturo",
         "bind",
         "btcli",
         "colmap",
@@ -2420,6 +2416,7 @@
         "libtorrent-rasterbar",
         "libxmlsec1",
         "llama.cpp",
+        "lux-cli",
         "makepkg",
         "mapnik",
         "mfterm",
@@ -2611,7 +2608,7 @@
       "path": "Formula/c/curl.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://curl.se",
-      "source_url": "https://curl.se/download/curl-8.23.0.tar.bz2",
+      "source_url": "https://curl.se/download/curl-8.24.0.tar.bz2",
       "head_url": "https://github.com/curl/curl.git",
       "upstream_provider": "github",
       "upstream_repo": "curl/curl",
@@ -2752,7 +2749,6 @@
         "wget"
       ],
       "transitive_openssl_formula_dependents": [
-        "arturo",
         "colmap",
         "efl",
         "freerdp",
@@ -3145,7 +3141,6 @@
         "python@3.15"
       ],
       "transitive_openssl_formula_dependents": [
-        "arturo",
         "colmap",
         "csound-plugins",
         "efl",
@@ -3389,6 +3384,7 @@
         "legba",
         "librefang",
         "librespot",
+        "lux-cli",
         "magika",
         "mdcat",
         "meli",
@@ -3513,7 +3509,6 @@
         "apt",
         "aptos",
         "arti",
-        "arturo",
         "asm-lsp",
         "asuka",
         "atuin",
@@ -3634,6 +3629,7 @@
         "librefang",
         "librespot",
         "llama.cpp",
+        "lux-cli",
         "magika",
         "mailcatcher",
         "mapnik",
@@ -3842,7 +3838,6 @@
       "transitive_openssl_formula_dependents": [
         "apt",
         "aptos",
-        "arturo",
         "colmap",
         "csound-plugins",
         "ecflow-ui",
@@ -3862,6 +3857,7 @@
         "karchive",
         "libfido2",
         "libfreefare",
+        "lux-cli",
         "mapnik",
         "mfterm",
         "monero",
@@ -3984,11 +3980,11 @@
         "rust"
       ],
       "transitive_openssl_formula_dependents": [
-        "arturo",
         "efl",
         "gdal",
         "gstreamer",
         "lastpass-cli",
+        "lux-cli",
         "mapnik",
         "monkeysphere",
         "mutt",
@@ -4273,7 +4269,6 @@
       ],
       "transitive_openssl_formula_dependents": [
         "amber",
-        "arturo",
         "ccache",
         "crystal",
         "crystal-icr",
@@ -4429,7 +4424,6 @@
         "wget"
       ],
       "transitive_openssl_formula_dependents": [
-        "arturo",
         "efl",
         "spice-gtk",
         "spice-server"
@@ -4528,7 +4522,6 @@
         "adios2",
         "apt",
         "aptos",
-        "arturo",
         "bind",
         "btcli",
         "colmap",
@@ -4578,6 +4571,7 @@
         "libtorrent-rasterbar",
         "libxmlsec1",
         "llama.cpp",
+        "lux-cli",
         "makepkg",
         "mapnik",
         "mfterm",
@@ -4706,6 +4700,7 @@
         "gittype",
         "gitui",
         "julia",
+        "lux-cli",
         "nushell",
         "projectable",
         "prr",
@@ -4730,7 +4725,6 @@
         "apt",
         "aptos",
         "arti",
-        "arturo",
         "asm-lsp",
         "asuka",
         "atuin",
@@ -4852,6 +4846,7 @@
         "librefang",
         "librespot",
         "llama.cpp",
+        "lux-cli",
         "magika",
         "mailcatcher",
         "mapnik",
@@ -5073,7 +5068,6 @@
         "cmake"
       ],
       "transitive_openssl_formula_dependents": [
-        "arturo",
         "efl",
         "gstreamer",
         "spice-gtk",
@@ -5218,7 +5212,6 @@
         "wget"
       ],
       "transitive_openssl_formula_dependents": [
-        "arturo",
         "colmap",
         "csound-plugins",
         "efl",
@@ -5350,7 +5343,6 @@
         "aptos",
         "argyll-cms",
         "arti",
-        "arturo",
         "asm-lsp",
         "asuka",
         "atuin",
@@ -5528,6 +5520,7 @@
         "llama.cpp",
         "llgo",
         "luvit",
+        "lux-cli",
         "magika",
         "mailcatcher",
         "makepkg",
@@ -5804,7 +5797,6 @@
         "cmake"
       ],
       "transitive_openssl_formula_dependents": [
-        "arturo",
         "efl",
         "ffmpeg@2.8",
         "gstreamer",
@@ -5873,7 +5865,6 @@
       ],
       "transitive_openssl_formula_dependencies": [],
       "transitive_openssl_formula_dependents": [
-        "arturo",
         "efl",
         "freeswitch",
         "gstreamer",
@@ -6086,7 +6077,7 @@
     {
       "name": "alpine",
       "path": "Formula/a/alpine.rb",
-      "openssl_dependency": "openssl@3",
+      "openssl_dependency": "openssl@4",
       "homepage": "https://alpineapp.email",
       "source_url": "https://alpineapp.email/alpine/release/src/alpine-2.26.tar.xz",
       "head_url": "https://repo.or.cz/alpine.git",
@@ -6095,7 +6086,7 @@
       "target_branch": "main",
       "staging_required_by": [],
       "dependencies": [
-        "openssl@3",
+        "openssl@4",
         "linux-pam"
       ],
       "openssl_formula_dependencies": [],
@@ -6555,59 +6546,6 @@
       "transitive_openssl_formula_dependents": []
     },
     {
-      "name": "arturo",
-      "path": "Formula/a/arturo.rb",
-      "openssl_dependency": "openssl@4",
-      "homepage": "https://arturo-lang.io/",
-      "source_url": "https://github.com/arturo-lang/arturo/archive/refs/tags/v0.10.0.tar.gz",
-      "upstream_provider": "github",
-      "upstream_repo": "arturo-lang/arturo",
-      "depth": null,
-      "target_branch": "main",
-      "staging_required_by": [],
-      "dependencies": [
-        "nim",
-        "gmp",
-        "mpfr",
-        "openssl@4",
-        "pkgconf",
-        "glib",
-        "gtk+3",
-        "libxcb",
-        "pcre",
-        "webkitgtk"
-      ],
-      "openssl_formula_dependencies": [
-        "nim"
-      ],
-      "openssl_formula_dependents": [],
-      "transitive_openssl_formula_dependencies": [
-        "cargo-c",
-        "cmake",
-        "coreutils",
-        "ffmpeg",
-        "gstreamer",
-        "krb5",
-        "libevent",
-        "libgit2",
-        "libshout",
-        "libssh2",
-        "nim",
-        "pipewire",
-        "pulseaudio",
-        "python@3.14",
-        "python@3.15",
-        "rtmpdump",
-        "ruby",
-        "rust",
-        "srt",
-        "srtp",
-        "systemd",
-        "wget"
-      ],
-      "transitive_openssl_formula_dependents": []
-    },
-    {
       "name": "asm-lsp",
       "path": "Formula/a/asm-lsp.rb",
       "openssl_dependency": "openssl@4",
@@ -6990,7 +6928,7 @@
       "path": "Formula/b/bibtexconv.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.nntb.no/~dreibh/bibtexconv/",
-      "source_url": "https://github.com/dreibh/bibtexconv/archive/refs/tags/bibtexconv-2.2.6.tar.gz",
+      "source_url": "https://github.com/dreibh/bibtexconv/archive/refs/tags/bibtexconv-2.2.7.tar.gz",
       "head_url": "https://github.com/dreibh/bibtexconv.git",
       "upstream_provider": "github",
       "upstream_repo": "dreibh/bibtexconv",
@@ -7072,7 +7010,7 @@
       "path": "Formula/b/bittensor.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://subtensor.vercel.app/",
-      "source_url": "https://files.pythonhosted.org/packages/61/ae/412e03547fb7fb801a9831ab18bbc66c9958ef6c96beeec94fe3739e0175/bittensor-11.3.8.tar.gz",
+      "source_url": "https://files.pythonhosted.org/packages/20/e6/c085f5aa062c8b465a17e6228f50a3354303f30ede373625c18fcd524e3d/bittensor-11.3.11.tar.gz",
       "upstream_provider": "python",
       "depth": null,
       "target_branch": "main",
@@ -7447,7 +7385,7 @@
       "path": "Formula/c/capnp.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://capnproto.org/",
-      "source_url": "https://github.com/capnproto/capnproto/archive/refs/tags/v1.5.0.tar.gz",
+      "source_url": "https://github.com/capnproto/capnproto/archive/refs/tags/v1.6.1.tar.gz",
       "head_url": "https://github.com/capnproto/capnproto.git",
       "upstream_provider": "github",
       "upstream_repo": "capnproto/capnproto",
@@ -13414,7 +13352,7 @@
       "path": "Formula/j/julia.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://julialang.org/",
-      "source_url": "https://github.com/JuliaLang/julia/releases/download/v1.13.4/julia-1.13.4-full.tar.gz",
+      "source_url": "https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5-full.tar.gz",
       "head_url": "https://github.com/JuliaLang/julia.git",
       "upstream_provider": "github",
       "upstream_repo": "JuliaLang/julia",
@@ -15392,6 +15330,47 @@
       "transitive_openssl_formula_dependents": []
     },
     {
+      "name": "lux-cli",
+      "path": "Formula/l/lux-cli.rb",
+      "openssl_dependency": "openssl@4",
+      "homepage": "https://lux.lumen-labs.org",
+      "source_url": "https://github.com/lumen-oss/lux/archive/refs/tags/v0.55.6.tar.gz",
+      "head_url": "https://github.com/lumen-oss/lux.git",
+      "upstream_provider": "github",
+      "upstream_repo": "lumen-oss/lux",
+      "depth": null,
+      "target_branch": "main",
+      "staging_required_by": [],
+      "dependencies": [
+        "pkgconf",
+        "rust",
+        "gpgme",
+        "libgit2",
+        "libgpg-error",
+        "libssh2",
+        "openssl@4",
+        "zlib-ng-compat"
+      ],
+      "openssl_formula_dependencies": [
+        "libgit2",
+        "libssh2",
+        "rust"
+      ],
+      "openssl_formula_dependents": [],
+      "transitive_openssl_formula_dependencies": [
+        "cargo-c",
+        "cmake",
+        "coreutils",
+        "libgit2",
+        "libssh2",
+        "python@3.15",
+        "rust",
+        "systemd",
+        "wget"
+      ],
+      "transitive_openssl_formula_dependents": []
+    },
+    {
       "name": "lynx",
       "path": "Formula/l/lynx.rb",
       "openssl_dependency": "openssl@4",
@@ -15984,7 +15963,7 @@
       "path": "Formula/m/memcached.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://memcached.org/",
-      "source_url": "https://www.memcached.org/files/memcached-1.6.46.tar.gz",
+      "source_url": "https://www.memcached.org/files/memcached-1.6.47.tar.gz",
       "head_url": "https://github.com/memcached/memcached.git",
       "upstream_provider": "github",
       "upstream_repo": "memcached/memcached",
@@ -17247,7 +17226,7 @@
       "path": "Formula/n/nagios.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.nagios.org/",
-      "source_url": "https://github.com/NagiosEnterprises/nagioscore/releases/download/nagios-4.5.14/nagios-4.5.14.tar.gz",
+      "source_url": "https://github.com/NagiosEnterprises/nagioscore/releases/download/nagios-4.5.15/nagios-4.5.15.tar.gz",
       "head_url": "https://github.com/NagiosEnterprises/nagioscore.git",
       "upstream_provider": "github",
       "upstream_repo": "NagiosEnterprises/nagioscore",
@@ -17646,7 +17625,6 @@
       ],
       "openssl_formula_dependencies": [],
       "openssl_formula_dependents": [
-        "arturo",
         "chawan",
         "min-lang"
       ],
@@ -17654,7 +17632,6 @@
         "cmake"
       ],
       "transitive_openssl_formula_dependents": [
-        "arturo",
         "chawan",
         "min-lang"
       ]
@@ -17758,7 +17735,7 @@
       "path": "Formula/n/node-build.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/nodenv/node-build",
-      "source_url": "https://github.com/nodenv/node-build/archive/refs/tags/v5.8.3.tar.gz",
+      "source_url": "https://github.com/nodenv/node-build/archive/refs/tags/v6.0.1.tar.gz",
       "head_url": "https://github.com/nodenv/node-build.git",
       "upstream_provider": "github",
       "upstream_repo": "nodenv/node-build",
@@ -22548,7 +22525,7 @@
       "path": "Formula/s/s3fs.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/s3fs-fuse/s3fs-fuse/wiki",
-      "source_url": "https://github.com/s3fs-fuse/s3fs-fuse/archive/refs/tags/v1.97.tar.gz",
+      "source_url": "https://github.com/s3fs-fuse/s3fs-fuse/archive/refs/tags/v1.98.tar.gz",
       "head_url": "https://github.com/s3fs-fuse/s3fs-fuse.git",
       "upstream_provider": "github",
       "upstream_repo": "s3fs-fuse/s3fs-fuse",
@@ -25278,7 +25255,7 @@
       "path": "Formula/t/trealla-prolog.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/trealla-prolog/trealla-prolog",
-      "source_url": "https://github.com/trealla-prolog/trealla-prolog/archive/refs/tags/v4.0.42.tar.gz",
+      "source_url": "https://github.com/trealla-prolog/trealla-prolog/archive/refs/tags/v4.1.3.tar.gz",
       "head_url": "https://github.com/trealla-prolog/trealla-prolog.git",
       "upstream_provider": "github",
       "upstream_repo": "trealla-prolog/trealla-prolog",
