@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T13:53:59Z",
+  "generated_at": "2026-12-23T13:38:54Z",
   "repository": "Homebrew/homebrew-core",
-  "git_head": "7662ef777275db656d973116d7952eb7980139d2",
+  "git_head": "ef6dd5aebfcf2ae0044ccfa96be41f2a1c9a0c34",
   "tracking_issue": "Homebrew/homebrew-core#278366",
   "staging_branch": "openssl-4-migration-staging",
   "staged_depths": {
@@ -60,7 +60,7 @@
       "gstreamer"
     ]
   },
-  "formula_count": 721,
+  "formula_count": 722,
   "formulae": [
     {
       "name": "apr-util",
@@ -447,6 +447,7 @@
         "codeberg-cli",
         "codesnap",
         "colmap",
+        "comby",
         "coreutils",
         "coturn",
         "couchbase-shell",
@@ -899,6 +900,7 @@
         "sipp",
         "slrn",
         "snapcast",
+        "sngrep",
         "snobol4",
         "snort",
         "snownews",
@@ -2374,6 +2376,7 @@
         "bind",
         "btcli",
         "colmap",
+        "comby",
         "coreutils",
         "cryfs",
         "csound-plugins",
@@ -4541,6 +4544,7 @@
         "bind",
         "btcli",
         "colmap",
+        "comby",
         "cryfs",
         "csound-plugins",
         "curl",
@@ -7033,7 +7037,7 @@
       "path": "Formula/b/bittensor.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://subtensor.vercel.app/",
-      "source_url": "https://files.pythonhosted.org/packages/79/47/a52cde1942b520ff00b6bf0c1fb8d87fb2e6320799275efd93bd2bbaf361/bittensor-11.3.15.tar.gz",
+      "source_url": "https://files.pythonhosted.org/packages/20/b2/5b1f7d1d85697047a0d92e1437858bd1de24b7eedcc472d91473923e1d4b/bittensor-11.3.16.tar.gz",
       "upstream_provider": "python",
       "depth": null,
       "target_branch": "main",
@@ -8329,6 +8333,37 @@
         "qtbase",
         "rust",
         "systemd",
+        "wget"
+      ],
+      "transitive_openssl_formula_dependents": []
+    },
+    {
+      "name": "comby",
+      "path": "Formula/c/comby.rb",
+      "openssl_dependency": "openssl@4",
+      "homepage": "https://comby.dev",
+      "source_url": "https://github.com/comby-tools/comby/archive/refs/tags/1.9.0.tar.gz",
+      "upstream_provider": "github",
+      "upstream_repo": "comby-tools/comby",
+      "depth": null,
+      "target_branch": "main",
+      "staging_required_by": [],
+      "dependencies": [
+        "autoconf",
+        "gmp",
+        "ocaml",
+        "opam",
+        "pkgconf",
+        "libev",
+        "openssl@4",
+        "zlib-ng-compat"
+      ],
+      "openssl_formula_dependencies": [],
+      "openssl_formula_dependents": [],
+      "transitive_openssl_formula_dependencies": [
+        "cmake",
+        "coreutils",
+        "rsync",
         "wget"
       ],
       "transitive_openssl_formula_dependents": []
@@ -9865,7 +9900,7 @@
       "path": "Formula/e/ejabberd.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.ejabberd.im",
-      "source_url": "https://github.com/processone/ejabberd/archive/refs/tags/26.09.tar.gz",
+      "source_url": "https://github.com/processone/ejabberd/archive/refs/tags/26.12.tar.gz",
       "head_url": "https://github.com/processone/ejabberd.git",
       "upstream_provider": "github",
       "upstream_repo": "processone/ejabberd",
@@ -12280,7 +12315,7 @@
       "path": "Formula/g/gsoap.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.genivia.com/products.html",
-      "source_url": "https://downloads.sourceforge.net/project/gsoap2/gsoap_2.8.148.zip",
+      "source_url": "https://downloads.sourceforge.net/project/gsoap2/gsoap_2.8.149.zip",
       "upstream_provider": "other",
       "depth": null,
       "target_branch": "main",
@@ -17397,7 +17432,7 @@
       "path": "Formula/n/near.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://near.cli.rs",
-      "source_url": "https://github.com/near/near-cli-rs/archive/refs/tags/v0.32.0.tar.gz",
+      "source_url": "https://github.com/near/near-cli-rs/archive/refs/tags/v0.33.0.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "near/near-cli-rs",
       "depth": null,
@@ -18583,7 +18618,7 @@
       "path": "Formula/o/openrtsp.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "http://www.live555.com/openRTSP",
-      "source_url": "https://download.live555.com/live.2026.12.21.tar.gz",
+      "source_url": "https://download.live555.com/live.2026.12.22.tar.gz",
       "upstream_provider": "other",
       "depth": null,
       "target_branch": "main",
@@ -18815,7 +18850,7 @@
       "path": "Formula/o/ortp.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://linphone.org/",
-      "source_url": "https://gitlab.linphone.org/BC/public/linphone-sdk/-/archive/5.5.50/linphone-sdk-5.5.50.tar.bz2",
+      "source_url": "https://gitlab.linphone.org/BC/public/linphone-sdk/-/archive/5.5.51/linphone-sdk-5.5.51.tar.bz2",
       "head_url": "https://gitlab.linphone.org/BC/public/linphone-sdk.git",
       "upstream_provider": "gitlab",
       "upstream_repo": "gitlab.linphone.org/BC/public/linphone-sdk",
@@ -20090,7 +20125,7 @@
       "path": "Formula/p/pkgx.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://pkgx.sh",
-      "source_url": "https://github.com/pkgxdev/pkgx/archive/refs/tags/v2.11.1.tar.gz",
+      "source_url": "https://github.com/pkgxdev/pkgx/archive/refs/tags/v2.11.2.tar.gz",
       "head_url": "https://github.com/pkgxdev/pkgx.git",
       "upstream_provider": "github",
       "upstream_repo": "pkgxdev/pkgx",
@@ -20454,7 +20489,7 @@
       "path": "Formula/p/proto.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://moonrepo.dev/proto",
-      "source_url": "https://github.com/moonrepo/proto/archive/refs/tags/v0.65.1.tar.gz",
+      "source_url": "https://github.com/moonrepo/proto/archive/refs/tags/v0.65.2.tar.gz",
       "head_url": "https://github.com/moonrepo/proto.git",
       "upstream_provider": "github",
       "upstream_repo": "moonrepo/proto",
@@ -21416,7 +21451,7 @@
       "path": "Formula/r/rabbitmq-c.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/alanxz/rabbitmq-c",
-      "source_url": "https://github.com/alanxz/rabbitmq-c/archive/refs/tags/v0.18.1.tar.gz",
+      "source_url": "https://github.com/alanxz/rabbitmq-c/archive/refs/tags/v0.18.2.tar.gz",
       "head_url": "https://github.com/alanxz/rabbitmq-c.git",
       "upstream_provider": "github",
       "upstream_repo": "alanxz/rabbitmq-c",
@@ -22325,6 +22360,7 @@
         "wget"
       ],
       "transitive_openssl_formula_dependents": [
+        "comby",
         "rpki-client"
       ]
     },
@@ -23524,11 +23560,14 @@
         "automake",
         "pkgconf",
         "ncurses",
-        "openssl@4"
+        "openssl@4",
+        "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [],
       "openssl_formula_dependents": [],
-      "transitive_openssl_formula_dependencies": [],
+      "transitive_openssl_formula_dependencies": [
+        "cmake"
+      ],
       "transitive_openssl_formula_dependents": []
     },
     {
@@ -23758,7 +23797,7 @@
       "path": "Formula/s/solana.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.anza.xyz/",
-      "source_url": "https://github.com/anza-xyz/agave/archive/refs/tags/v4.5.0.tar.gz",
+      "source_url": "https://github.com/anza-xyz/agave/archive/refs/tags/v4.5.2.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "anza-xyz/agave",
       "depth": null,
@@ -25388,7 +25427,7 @@
       "path": "Formula/t/trealla-prolog.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/trealla-prolog/trealla-prolog",
-      "source_url": "https://github.com/trealla-prolog/trealla-prolog/archive/refs/tags/v4.2.2.tar.gz",
+      "source_url": "https://github.com/trealla-prolog/trealla-prolog/archive/refs/tags/v4.2.5.tar.gz",
       "head_url": "https://github.com/trealla-prolog/trealla-prolog.git",
       "upstream_provider": "github",
       "upstream_repo": "trealla-prolog/trealla-prolog",
@@ -26031,7 +26070,7 @@
       "path": "Formula/v/vtcode.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://vinhnx.github.io",
-      "source_url": "https://static.crates.io/crates/vtcode/vtcode-0.192.4.crate",
+      "source_url": "https://static.crates.io/crates/vtcode/vtcode-0.193.0.crate",
       "head_url": "https://github.com/vinhnx/vtcode.git",
       "upstream_provider": "github",
       "upstream_repo": "vinhnx/vtcode",
@@ -26952,7 +26991,7 @@
       "path": "Formula/z/zabbix.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.zabbix.com/",
-      "source_url": "https://cdn.zabbix.com/zabbix/sources/stable/8.0/zabbix-8.0.0.tar.gz",
+      "source_url": "https://cdn.zabbix.com/zabbix/sources/stable/8.0/zabbix-8.0.1.tar.gz",
       "head_url": "https://github.com/zabbix/zabbix.git",
       "upstream_provider": "github",
       "upstream_repo": "zabbix/zabbix",
