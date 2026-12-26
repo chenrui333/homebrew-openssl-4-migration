@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T13:37:43Z",
+  "generated_at": "2026-12-26T12:54:28Z",
   "repository": "Homebrew/homebrew-core",
-  "git_head": "e1cb15fa13437900c4d0cab594d01bace311da88",
+  "git_head": "cd48aced257a14dcfba6edeace0dad33bd9c8773",
   "tracking_issue": "Homebrew/homebrew-core#278366",
   "staging_branch": "openssl-4-migration-staging",
   "staged_depths": {
