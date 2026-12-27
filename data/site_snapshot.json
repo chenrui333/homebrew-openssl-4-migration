@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:54:28Z",
+  "generated_at": "2026-12-27T13:05:49Z",
   "repository": "Homebrew/homebrew-core",
   "tracking_issue": "Homebrew/homebrew-core#278366",
   "target_branch": "openssl-4-migration-staging",
@@ -20,7 +20,7 @@
       "live_status": "DONE",
       "depth": 0,
       "group_label": "Batch 0 — Roots",
-      "impact_count": 634,
+      "impact_count": 636,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -55,7 +55,7 @@
       "live_status": "DONE",
       "depth": null,
       "group_label": "Staging closure",
-      "impact_count": 442,
+      "impact_count": 444,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -90,7 +90,7 @@
       "live_status": "DONE",
       "depth": 0,
       "group_label": "Batch 0 — Roots",
-      "impact_count": 294,
+      "impact_count": 295,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -130,7 +130,7 @@
       "live_status": "DONE",
       "depth": null,
       "group_label": "Staging closure",
-      "impact_count": 273,
+      "impact_count": 274,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -170,7 +170,7 @@
       "live_status": "DONE",
       "depth": 1,
       "group_label": "Batch 1",
-      "impact_count": 271,
+      "impact_count": 272,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -213,7 +213,7 @@
       "live_status": "DONE",
       "depth": null,
       "group_label": "Staging closure",
-      "impact_count": 130,
+      "impact_count": 131,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -248,7 +248,7 @@
       "live_status": "DONE",
       "depth": 0,
       "group_label": "Batch 0 — Roots",
-      "impact_count": 130,
+      "impact_count": 131,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -318,7 +318,7 @@
       "live_status": "DONE",
       "depth": 1,
       "group_label": "Batch 1",
-      "impact_count": 69,
+      "impact_count": 70,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -398,7 +398,7 @@
       "live_status": "DONE",
       "depth": 0,
       "group_label": "Batch 0 — Roots",
-      "impact_count": 26,
+      "impact_count": 27,
       "target_branch": "openssl-4-migration-staging",
       "pr": {
         "number": 0,
@@ -925,6 +925,49 @@
       }
     },
     {
+      "name": "cryptography",
+      "live_status": "DONE",
+      "depth": 2,
+      "group_label": "Batch 2",
+      "impact_count": 9,
+      "target_branch": "openssl-4-migration-staging",
+      "pr": {
+        "number": 0,
+        "url": "",
+        "base": "",
+        "is_draft": false,
+        "merge_state": "",
+        "updated_at": ""
+      },
+      "readiness": [
+        "done"
+      ],
+      "next_action": "Done",
+      "upstream": {
+        "provider": "github",
+        "repo": "pyca/cryptography",
+        "url": "https://github.com/pyca/cryptography"
+      },
+      "issues": [
+        {
+          "label": "issues#14656",
+          "state": "closed",
+          "status": "reference",
+          "title": "OpenSSL 4.0.0 support",
+          "url": "https://github.com/pyca/cryptography/issues/14656"
+        }
+      ],
+      "flags": {
+        "current_gate": false,
+        "ready": false,
+        "draft": false,
+        "ci_blocked": false,
+        "base_mismatch": false,
+        "missing_pr": false,
+        "upstream_blocked": false
+      }
+    },
+    {
       "name": "grpc",
       "live_status": "DONE",
       "depth": 0,
@@ -992,49 +1035,6 @@
         "url": ""
       },
       "issues": [],
-      "flags": {
-        "current_gate": false,
-        "ready": false,
-        "draft": false,
-        "ci_blocked": false,
-        "base_mismatch": false,
-        "missing_pr": false,
-        "upstream_blocked": false
-      }
-    },
-    {
-      "name": "cryptography",
-      "live_status": "DONE",
-      "depth": 2,
-      "group_label": "Batch 2",
-      "impact_count": 8,
-      "target_branch": "openssl-4-migration-staging",
-      "pr": {
-        "number": 0,
-        "url": "",
-        "base": "",
-        "is_draft": false,
-        "merge_state": "",
-        "updated_at": ""
-      },
-      "readiness": [
-        "done"
-      ],
-      "next_action": "Done",
-      "upstream": {
-        "provider": "github",
-        "repo": "pyca/cryptography",
-        "url": "https://github.com/pyca/cryptography"
-      },
-      "issues": [
-        {
-          "label": "issues#14656",
-          "state": "closed",
-          "status": "reference",
-          "title": "OpenSSL 4.0.0 support",
-          "url": "https://github.com/pyca/cryptography/issues/14656"
-        }
-      ],
       "flags": {
         "current_gate": false,
         "ready": false,
@@ -1121,6 +1121,46 @@
       }
     },
     {
+      "name": "net-snmp",
+      "live_status": "DONE",
+      "depth": null,
+      "group_label": "Staging closure",
+      "impact_count": 7,
+      "target_branch": "openssl-4-migration-staging",
+      "pr": {
+        "number": 0,
+        "url": "",
+        "base": "",
+        "is_draft": false,
+        "merge_state": "",
+        "updated_at": ""
+      },
+      "readiness": [
+        "done"
+      ],
+      "next_action": "Done",
+      "upstream": {
+        "provider": "github",
+        "repo": "net-snmp/net-snmp",
+        "url": "https://github.com/net-snmp/net-snmp"
+      },
+      "issues": [
+        {
+          "label": "search",
+          "url": "https://github.com/search?q=repo%3Anet-snmp%2Fnet-snmp+%22OpenSSL+4%22\u0026type=issues"
+        }
+      ],
+      "flags": {
+        "current_gate": false,
+        "ready": false,
+        "draft": false,
+        "ci_blocked": false,
+        "base_mismatch": false,
+        "missing_pr": false,
+        "upstream_blocked": false
+      }
+    },
+    {
       "name": "folly",
       "live_status": "DONE",
       "depth": 1,
@@ -1148,46 +1188,6 @@
         {
           "label": "search",
           "url": "https://github.com/search?q=repo%3Ameta%2Ffolly+%22OpenSSL+4%22\u0026type=issues"
-        }
-      ],
-      "flags": {
-        "current_gate": false,
-        "ready": false,
-        "draft": false,
-        "ci_blocked": false,
-        "base_mismatch": false,
-        "missing_pr": false,
-        "upstream_blocked": false
-      }
-    },
-    {
-      "name": "net-snmp",
-      "live_status": "DONE",
-      "depth": null,
-      "group_label": "Staging closure",
-      "impact_count": 6,
-      "target_branch": "openssl-4-migration-staging",
-      "pr": {
-        "number": 0,
-        "url": "",
-        "base": "",
-        "is_draft": false,
-        "merge_state": "",
-        "updated_at": ""
-      },
-      "readiness": [
-        "done"
-      ],
-      "next_action": "Done",
-      "upstream": {
-        "provider": "github",
-        "repo": "net-snmp/net-snmp",
-        "url": "https://github.com/net-snmp/net-snmp"
-      },
-      "issues": [
-        {
-          "label": "search",
-          "url": "https://github.com/search?q=repo%3Anet-snmp%2Fnet-snmp+%22OpenSSL+4%22\u0026type=issues"
         }
       ],
       "flags": {
