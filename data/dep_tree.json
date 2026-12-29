@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T16:27:49Z",
+  "generated_at": "2026-12-29T14:55:58Z",
   "repository": "Homebrew/homebrew-core",
-  "git_head": "6989dcbf3720261a2aec4e586243b7e85e3ec86d",
+  "git_head": "681dae79107279fb86c82b7f82f99ca1a4a30de8",
   "tracking_issue": "Homebrew/homebrew-core#278366",
   "staging_branch": "openssl-4-migration-staging",
   "staged_depths": {
@@ -94,9 +94,7 @@
         "php@8.5",
         "redwax-tool"
       ],
-      "transitive_openssl_formula_dependencies": [
-        "cmake"
-      ],
+      "transitive_openssl_formula_dependencies": [],
       "transitive_openssl_formula_dependents": [
         "apache-serf",
         "httpd",
@@ -125,7 +123,6 @@
       "staging_reason": "staged-depth",
       "staging_required_by": [
         "apache-arrow",
-        "apr-util",
         "bind",
         "cargo-c",
         "cryptography",
@@ -371,7 +368,6 @@
       ],
       "transitive_openssl_formula_dependencies": [],
       "transitive_openssl_formula_dependents": [
-        "activemq-cpp",
         "adios2",
         "afflib",
         "aiken",
@@ -386,7 +382,6 @@
         "apache-serf",
         "apib",
         "apkeep",
-        "apr-util",
         "apt",
         "aptos",
         "argyll-cms",
@@ -537,7 +532,6 @@
         "forbidden",
         "forgejo-cli",
         "fossil",
-        "fq",
         "freeradius-server",
         "freerdp",
         "freeswitch",
@@ -782,7 +776,6 @@
         "pgbackrest",
         "pgbouncer",
         "pgloader",
-        "pgrx",
         "php",
         "php@8.1",
         "php@8.2",
@@ -872,6 +865,7 @@
         "ruby@3.2",
         "ruby@3.3",
         "ruby@3.4",
+        "ruby@4.0",
         "rust",
         "rustup",
         "rye",
@@ -1628,7 +1622,6 @@
         "gstreamer",
         "node",
         "php",
-        "qtbase",
         "ruby",
         "rust"
       ],
@@ -1735,7 +1728,6 @@
         "duckscript",
         "dura",
         "dynein",
-        "ecflow-ui",
         "echtvar",
         "edbrowse",
         "efl",
@@ -1782,7 +1774,6 @@
         "gpac",
         "grin-wallet",
         "gstreamer",
-        "gwenhywfar",
         "hcxtools",
         "hf",
         "hf-mount",
@@ -1796,7 +1787,6 @@
         "jcode",
         "julia",
         "jwt-hack",
-        "karchive",
         "komac",
         "kty",
         "lakekeeper",
@@ -1852,7 +1842,6 @@
         "pdal",
         "pdnsrec",
         "pgbackrest",
-        "pgrx",
         "php",
         "php@8.1",
         "php@8.2",
@@ -1878,8 +1867,6 @@
         "qobine-web",
         "qsv",
         "qt@5",
-        "qtbase",
-        "qxmpp",
         "rails-mcp-server",
         "rathole",
         "rattler-build",
@@ -1899,6 +1886,7 @@
         "ruby@3.2",
         "ruby@3.3",
         "ruby@3.4",
+        "ruby@4.0",
         "rust",
         "rustup",
         "rye",
@@ -1931,7 +1919,6 @@
         "sqlx-cli",
         "ssh-tpm-agent",
         "sylpheed",
-        "synergy-core",
         "syslog-ng",
         "tabiew",
         "tectonic",
@@ -1965,8 +1952,7 @@
         "yek",
         "yozefu",
         "zeek",
-        "zellij",
-        "zurl"
+        "zellij"
       ]
     },
     {
@@ -2021,7 +2007,7 @@
       "dependencies": [
         "openssl@4",
         "llvm",
-        "util-linux"
+        "libuuid"
       ],
       "openssl_formula_dependencies": [],
       "openssl_formula_dependents": [
@@ -2360,7 +2346,7 @@
         "openssl@4",
         "gettext",
         "libunistring",
-        "util-linux",
+        "libuuid",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [],
@@ -3045,8 +3031,8 @@
         "openssl@4",
         "readline",
         "zstd",
+        "libuuid",
         "linux-pam",
-        "util-linux",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -3086,8 +3072,8 @@
         "openssl@4",
         "readline",
         "zstd",
+        "libuuid",
         "linux-pam",
-        "util-linux",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -3216,12 +3202,12 @@
         "gdk-pixbuf",
         "gtk+3",
         "libdrm",
+        "libglvnd",
         "libice",
         "libsm",
         "libx11",
         "libxcb",
         "libxkbcommon",
-        "mesa",
         "pango",
         "systemd",
         "wayland",
@@ -3250,10 +3236,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
-        "libssh2",
         "python@3.15",
-        "rust",
         "systemd",
         "wget"
       ],
@@ -3289,7 +3272,6 @@
         "gdal",
         "gstreamer",
         "node",
-        "qtbase",
         "ruby"
       ],
       "dependencies": [
@@ -3427,7 +3409,6 @@
         "oterm",
         "pay",
         "pdnsrec",
-        "pgrx",
         "pixi",
         "pixi-pack",
         "pkgx",
@@ -3459,6 +3440,7 @@
         "ruby@3.2",
         "ruby@3.3",
         "ruby@3.4",
+        "ruby@4.0",
         "rustup",
         "rye",
         "sapling",
@@ -3576,7 +3558,6 @@
         "duckscript",
         "dura",
         "dynein",
-        "ecflow-ui",
         "echtvar",
         "efl",
         "ejabberd",
@@ -3621,7 +3602,6 @@
         "gpac",
         "grin-wallet",
         "gstreamer",
-        "gwenhywfar",
         "hf",
         "hf-mount",
         "himalaya",
@@ -3633,7 +3613,6 @@
         "intermodal",
         "jcode",
         "jwt-hack",
-        "karchive",
         "komac",
         "kty",
         "lakekeeper",
@@ -3683,7 +3662,6 @@
         "pay",
         "pdal",
         "pdnsrec",
-        "pgrx",
         "picoruby",
         "pixi",
         "pixi-pack",
@@ -3703,8 +3681,6 @@
         "qobine-web",
         "qsv",
         "qt@5",
-        "qtbase",
-        "qxmpp",
         "rails-mcp-server",
         "rathole",
         "rattler-build",
@@ -3724,6 +3700,7 @@
         "ruby@3.2",
         "ruby@3.3",
         "ruby@3.4",
+        "ruby@4.0",
         "rustup",
         "rye",
         "sapling",
@@ -3753,7 +3730,6 @@
         "sqlx-cli",
         "ssh-tpm-agent",
         "sylpheed",
-        "synergy-core",
         "syslog-ng",
         "tabiew",
         "tectonic",
@@ -3786,8 +3762,7 @@
         "yek",
         "yozefu",
         "zeek",
-        "zellij",
-        "zurl"
+        "zellij"
       ]
     },
     {
@@ -4260,7 +4235,7 @@
       "path": "Formula/r/ruby.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.ruby-lang.org/",
-      "source_url": "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz",
+      "source_url": "https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz",
       "head_url": "https://github.com/ruby/ruby.git",
       "upstream_provider": "github",
       "upstream_repo": "ruby/ruby",
@@ -4281,7 +4256,6 @@
       ],
       "openssl_formula_dependents": [
         "fastlane",
-        "mailcatcher",
         "picoruby",
         "rails-mcp-server"
       ],
@@ -4302,7 +4276,6 @@
         "git-xet",
         "hf",
         "lavinmq",
-        "mailcatcher",
         "mdcat",
         "noir",
         "omnara",
@@ -4700,7 +4673,6 @@
         "gdal",
         "gstreamer",
         "node",
-        "qtbase",
         "ruby",
         "rust"
       ],
@@ -4806,7 +4778,6 @@
         "duckscript",
         "dura",
         "dynein",
-        "ecflow-ui",
         "echtvar",
         "efl",
         "ejabberd",
@@ -4851,7 +4822,6 @@
         "gpac",
         "grin-wallet",
         "gstreamer",
-        "gwenhywfar",
         "hf",
         "hf-mount",
         "himalaya",
@@ -4864,7 +4834,6 @@
         "jcode",
         "julia",
         "jwt-hack",
-        "karchive",
         "komac",
         "kty",
         "lakekeeper",
@@ -4914,7 +4883,6 @@
         "pay",
         "pdal",
         "pdnsrec",
-        "pgrx",
         "picoruby",
         "pixi",
         "pixi-pack",
@@ -4934,8 +4902,6 @@
         "qobine-web",
         "qsv",
         "qt@5",
-        "qtbase",
-        "qxmpp",
         "rails-mcp-server",
         "rathole",
         "rattler-build",
@@ -4955,6 +4921,7 @@
         "ruby@3.2",
         "ruby@3.3",
         "ruby@3.4",
+        "ruby@4.0",
         "rust",
         "rustup",
         "rye",
@@ -4985,7 +4952,6 @@
         "sqlx-cli",
         "ssh-tpm-agent",
         "sylpheed",
-        "synergy-core",
         "syslog-ng",
         "tabiew",
         "tectonic",
@@ -5018,8 +4984,7 @@
         "yek",
         "yozefu",
         "zeek",
-        "zellij",
-        "zurl"
+        "zellij"
       ]
     },
     {
@@ -5649,7 +5614,6 @@
         "pgbackrest",
         "pgbouncer",
         "pgloader",
-        "pgrx",
         "php",
         "php@8.1",
         "php@8.2",
@@ -5721,6 +5685,7 @@
         "ruby@3.2",
         "ruby@3.3",
         "ruby@3.4",
+        "ruby@4.0",
         "rust",
         "rustup",
         "rye",
@@ -5972,9 +5937,7 @@
       ],
       "openssl_formula_dependencies": [],
       "openssl_formula_dependents": [],
-      "transitive_openssl_formula_dependencies": [
-        "cmake"
-      ],
+      "transitive_openssl_formula_dependencies": [],
       "transitive_openssl_formula_dependents": []
     },
     {
@@ -7053,7 +7016,7 @@
       "path": "Formula/b/bittensor.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://subtensor.vercel.app/",
-      "source_url": "https://files.pythonhosted.org/packages/c9/11/b2c5f6a5beb027936700737828245e18f4ed58e7480310f75e8ca0cd8b00/bittensor-11.3.17.tar.gz",
+      "source_url": "https://files.pythonhosted.org/packages/89/cd/e23e06d2d19de27c9acb02a72d7cf37eb5277f1a2a7bf4d5b4b519cae77a/bittensor-11.3.18.tar.gz",
       "upstream_provider": "python",
       "depth": null,
       "target_branch": "main",
@@ -8327,7 +8290,7 @@
         "suite-sparse",
         "gflags",
         "libomp",
-        "mesa"
+        "libglvnd"
       ],
       "openssl_formula_dependencies": [
         "cmake",
@@ -9043,7 +9006,7 @@
         "cmake",
         "nlohmann-json",
         "openssl@4",
-        "util-linux"
+        "libuuid"
       ],
       "openssl_formula_dependencies": [
         "cmake"
@@ -9589,7 +9552,7 @@
         "c-ares",
         "jsoncpp",
         "openssl@4",
-        "util-linux",
+        "libuuid",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -9607,7 +9570,7 @@
       "path": "Formula/d/duckscript.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://sagiegurari.github.io/duckscript",
-      "source_url": "https://github.com/sagiegurari/duckscript/archive/refs/tags/0.12.0.tar.gz",
+      "source_url": "https://github.com/sagiegurari/duckscript/archive/refs/tags/0.13.1.tar.gz",
       "head_url": "https://github.com/sagiegurari/duckscript.git",
       "upstream_provider": "github",
       "upstream_repo": "sagiegurari/duckscript",
@@ -9837,11 +9800,8 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
-        "libssh2",
         "python@3.15",
         "qtbase",
-        "rust",
         "systemd",
         "wget"
       ],
@@ -10077,7 +10037,6 @@
         "coreutils",
         "gmp",
         "openssl@4",
-        "xz",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -11052,7 +11011,6 @@
       "dependencies": [
         "pkgconf",
         "rust",
-        "bzip2",
         "openssl@4"
       ],
       "openssl_formula_dependencies": [
@@ -11183,7 +11141,7 @@
       "path": "Formula/f/fnox.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://fnox.jdx.dev/",
-      "source_url": "https://github.com/jdx/fnox/archive/refs/tags/v1.55.0.tar.gz",
+      "source_url": "https://github.com/jdx/fnox/archive/refs/tags/v1.57.0.tar.gz",
       "head_url": "https://github.com/jdx/fnox.git",
       "upstream_provider": "github",
       "upstream_repo": "jdx/fnox",
@@ -11330,14 +11288,12 @@
       "dependencies": [
         "concurrencykit",
         "jlog",
-        "openssl@4",
-        "util-linux"
+        "libuuid",
+        "openssl@4"
       ],
       "openssl_formula_dependencies": [],
       "openssl_formula_dependents": [],
-      "transitive_openssl_formula_dependencies": [
-        "cmake"
-      ],
+      "transitive_openssl_formula_dependencies": [],
       "transitive_openssl_formula_dependents": []
     },
     {
@@ -11378,7 +11334,7 @@
       "path": "Formula/f/freerdp.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.freerdp.com/",
-      "source_url": "https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.35.0.tar.gz",
+      "source_url": "https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.35.1.tar.gz",
       "head_url": "https://github.com/FreeRDP/FreeRDP.git",
       "upstream_provider": "github",
       "upstream_repo": "FreeRDP/FreeRDP",
@@ -11482,7 +11438,7 @@
         "speexdsp",
         "sqlite",
         "srtp",
-        "util-linux",
+        "libuuid",
         "nasm"
       ],
       "openssl_formula_dependencies": [
@@ -11608,7 +11564,7 @@
         "json-c",
         "openjpeg",
         "openssl@4",
-        "util-linux",
+        "libuuid",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -11627,7 +11583,7 @@
       "path": "Formula/g/gensio.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/cminyard/gensio",
-      "source_url": "https://github.com/cminyard/gensio/releases/download/v3.0.5/gensio-3.0.5.tar.gz",
+      "source_url": "https://github.com/cminyard/gensio/releases/download/v3.0.6/gensio-3.0.6.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "cminyard/gensio",
       "depth": null,
@@ -12299,7 +12255,7 @@
         "openssl@4",
         "libbsd",
         "libmd",
-        "util-linux",
+        "libuuid",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -12498,11 +12454,8 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
-        "libssh2",
         "python@3.15",
         "qtbase",
-        "rust",
         "systemd",
         "wget"
       ],
@@ -13642,11 +13595,8 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
-        "libssh2",
         "python@3.15",
         "qtbase",
-        "rust",
         "systemd",
         "wget"
       ],
@@ -13779,8 +13729,7 @@
       "dependencies": [
         "pkgconf",
         "rust",
-        "openssl@4",
-        "zlib-ng-compat"
+        "openssl@4"
       ],
       "openssl_formula_dependencies": [
         "rust"
@@ -15333,7 +15282,7 @@
       "path": "Formula/lib/libxmlsec1.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.aleksey.com/xmlsec/",
-      "source_url": "https://github.com/lsh123/xmlsec/releases/download/1.3.13/xmlsec1-1.3.13.tar.gz",
+      "source_url": "https://github.com/lsh123/xmlsec/releases/download/1.3.14/xmlsec1-1.3.14.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "lsh123/xmlsec",
       "depth": null,
@@ -15617,11 +15566,11 @@
         "pkgconf",
         "libyaml",
         "openssl@4",
-        "ruby",
+        "ruby@4.0",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
-        "ruby"
+        "ruby@4.0"
       ],
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
@@ -15629,7 +15578,7 @@
         "libgit2",
         "libssh2",
         "python@3.15",
-        "ruby",
+        "ruby@4.0",
         "rust"
       ],
       "transitive_openssl_formula_dependents": []
@@ -17659,8 +17608,8 @@
         "freeipmi",
         "libcap",
         "libmnl",
+        "libuuid",
         "systemd",
-        "util-linux",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -17833,7 +17782,7 @@
         "ncurses",
         "openssl@4",
         "xapian",
-        "util-linux",
+        "libuuid",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -18707,7 +18656,7 @@
       "path": "Formula/o/openrtsp.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "http://www.live555.com/openRTSP",
-      "source_url": "https://download.live555.com/live.2026.12.27.tar.gz",
+      "source_url": "https://download.live555.com/live.2026.12.29.tar.gz",
       "upstream_provider": "other",
       "depth": null,
       "target_branch": "main",
@@ -18756,7 +18705,7 @@
       "path": "Formula/o/openssh.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.openssh.com/",
-      "source_url": "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.7p1.tar.gz",
+      "source_url": "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.7p2.tar.gz",
       "head_url": "https://github.com/openssh/openssh-portable.git",
       "upstream_provider": "github",
       "upstream_repo": "openssh/openssh-portable",
@@ -18796,7 +18745,7 @@
       "path": "Formula/o/openssh-sk-provider.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.openssh.com/",
-      "source_url": "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.7p1.tar.gz",
+      "source_url": "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.7p2.tar.gz",
       "head_url": "https://github.com/openssh/openssh-portable.git",
       "upstream_provider": "github",
       "upstream_repo": "openssh/openssh-portable",
@@ -18939,7 +18888,7 @@
       "path": "Formula/o/ortp.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://linphone.org/",
-      "source_url": "https://gitlab.linphone.org/BC/public/linphone-sdk/-/archive/5.5.52/linphone-sdk-5.5.52.tar.bz2",
+      "source_url": "https://gitlab.linphone.org/BC/public/linphone-sdk/-/archive/5.5.53/linphone-sdk-5.5.53.tar.bz2",
       "head_url": "https://gitlab.linphone.org/BC/public/linphone-sdk.git",
       "upstream_provider": "gitlab",
       "upstream_repo": "gitlab.linphone.org/BC/public/linphone-sdk",
@@ -19623,35 +19572,6 @@
       "transitive_openssl_formula_dependents": []
     },
     {
-      "name": "pgrx",
-      "path": "Formula/p/pgrx.rb",
-      "openssl_dependency": "openssl@4",
-      "homepage": "https://github.com/pgcentralfoundation/pgrx",
-      "source_url": "https://github.com/pgcentralfoundation/pgrx/archive/refs/tags/v0.20.1.tar.gz",
-      "upstream_provider": "github",
-      "upstream_repo": "pgcentralfoundation/pgrx",
-      "depth": null,
-      "target_branch": "main",
-      "staging_required_by": [],
-      "dependencies": [
-        "pkgconf",
-        "rust",
-        "openssl@4"
-      ],
-      "openssl_formula_dependencies": [
-        "rust"
-      ],
-      "openssl_formula_dependents": [],
-      "transitive_openssl_formula_dependencies": [
-        "cmake",
-        "libgit2",
-        "libssh2",
-        "python@3.15",
-        "rust"
-      ],
-      "transitive_openssl_formula_dependents": []
-    },
-    {
       "name": "php@8.1",
       "path": "Formula/p/php@8.1.rb",
       "openssl_dependency": "openssl@4",
@@ -20068,8 +19988,7 @@
         "cmake",
         "pkgconf",
         "rust",
-        "openssl@4",
-        "xz"
+        "openssl@4"
       ],
       "openssl_formula_dependencies": [
         "cmake",
@@ -20453,8 +20372,8 @@
         "openssl@4",
         "readline",
         "zstd",
+        "libuuid",
         "linux-pam",
-        "util-linux",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -20487,8 +20406,8 @@
         "openssl@4",
         "readline",
         "zstd",
+        "libuuid",
         "linux-pam",
-        "util-linux",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -20523,8 +20442,8 @@
         "openssl@4",
         "readline",
         "zstd",
+        "libuuid",
         "linux-pam",
-        "util-linux",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -20578,7 +20497,7 @@
       "path": "Formula/p/proto.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://moonrepo.dev/proto",
-      "source_url": "https://github.com/moonrepo/proto/archive/refs/tags/v0.65.2.tar.gz",
+      "source_url": "https://github.com/moonrepo/proto/archive/refs/tags/v0.65.3.tar.gz",
       "head_url": "https://github.com/moonrepo/proto.git",
       "upstream_provider": "github",
       "upstream_repo": "moonrepo/proto",
@@ -21525,11 +21444,8 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
-        "libssh2",
         "python@3.15",
         "qtbase",
-        "rust",
         "systemd",
         "wget"
       ],
@@ -21670,9 +21586,7 @@
       "dependencies": [
         "pkgconf",
         "rust",
-        "openssl@4",
-        "xz",
-        "zlib-ng-compat"
+        "openssl@4"
       ],
       "openssl_formula_dependencies": [
         "rust"
@@ -21797,7 +21711,7 @@
         "grpc",
         "openssl@4",
         "protobuf",
-        "util-linux"
+        "libuuid"
       ],
       "openssl_formula_dependencies": [
         "cmake",
@@ -22202,11 +22116,11 @@
         "xxhash",
         "xz",
         "zstd",
+        "libglvnd",
         "libx11",
         "libxext",
         "libxft",
         "libxpm",
-        "mesa",
         "mesa-glu",
         "zlib-ng-compat"
       ],
@@ -22424,7 +22338,7 @@
       "path": "Formula/r/rsync.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://rsync.samba.org/",
-      "source_url": "https://github.com/RsyncProject/rsync/releases/download/v3.5.2/rsync-3.5.2.tar.gz",
+      "source_url": "https://github.com/RsyncProject/rsync/releases/download/v3.5.3/rsync-3.5.3.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "RsyncProject/rsync",
       "depth": null,
@@ -22658,6 +22572,40 @@
         "rust"
       ],
       "transitive_openssl_formula_dependents": []
+    },
+    {
+      "name": "ruby@4.0",
+      "path": "Formula/r/ruby@4.0.rb",
+      "openssl_dependency": "openssl@4",
+      "homepage": "https://www.ruby-lang.org/",
+      "source_url": "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz",
+      "upstream_provider": "other",
+      "depth": null,
+      "target_branch": "main",
+      "staging_required_by": [],
+      "dependencies": [
+        "pkgconf",
+        "rust",
+        "libyaml",
+        "openssl@4",
+        "zlib-ng-compat"
+      ],
+      "openssl_formula_dependencies": [
+        "rust"
+      ],
+      "openssl_formula_dependents": [
+        "mailcatcher"
+      ],
+      "transitive_openssl_formula_dependencies": [
+        "cmake",
+        "libgit2",
+        "libssh2",
+        "python@3.15",
+        "rust"
+      ],
+      "transitive_openssl_formula_dependents": [
+        "mailcatcher"
+      ]
     },
     {
       "name": "rustup",
@@ -24647,11 +24595,8 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
-        "libssh2",
         "python@3.15",
         "qtbase",
-        "rust",
         "systemd",
         "wget"
       ],
@@ -26162,7 +26107,7 @@
       "path": "Formula/v/vtcode.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://vinhnx.github.io",
-      "source_url": "https://static.crates.io/crates/vtcode/vtcode-0.195.0.crate",
+      "source_url": "https://static.crates.io/crates/vtcode/vtcode-0.195.2.crate",
       "head_url": "https://github.com/vinhnx/vtcode.git",
       "upstream_provider": "github",
       "upstream_repo": "vinhnx/vtcode",
@@ -26893,7 +26838,7 @@
         "libzip",
         "openssl@4",
         "readline",
-        "util-linux",
+        "libuuid",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -27318,11 +27263,8 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
-        "libssh2",
         "python@3.15",
         "qtbase",
-        "rust",
         "systemd",
         "wget"
       ],
