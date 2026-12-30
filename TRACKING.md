@@ -1,4 +1,4 @@
-OpenSSL 4 Migration Status (2026-12-29)
+OpenSSL 4 Migration Status (2026-12-30)
 ========================================
 Total pending:  4
 Total done:     53 (93.0%)
@@ -60,7 +60,7 @@ Batch 3 -> openssl-4-migration-staging   [1/1 done]
 Staging closure -> openssl-4-migration-staging   [13/13 done]
   aws-c-cal                DONE
   coreutils                DONE
-  libgit2                  DONE
+  libgit2@1.9              DONE
   libngtcp2                DONE
   libshout                 DONE
   libzip                   DONE

@@ -1,4 +1,4 @@
-# OpenSSL 4 Migration Checklist (2026-12-29)
+# OpenSSL 4 Migration Checklist (2026-12-30)
 
 Progress: **53/57 (93.0%)**
 Tracking issue: [Homebrew/homebrew-core#278366](https://github.com/Homebrew/homebrew-core/issues/278366)
@@ -66,7 +66,7 @@ Tracking issue: [Homebrew/homebrew-core#278366](https://github.com/Homebrew/home
 
 - [x] ~~aws-c-cal~~
 - [x] ~~coreutils~~
-- [x] ~~libgit2~~
+- [x] ~~libgit2@1.9~~
 - [x] ~~libngtcp2~~
 - [x] ~~libshout~~
 - [x] ~~libzip~~

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T14:55:58Z",
+  "generated_at": "2026-12-30T14:11:43Z",
   "repository": "Homebrew/homebrew-core",
-  "git_head": "681dae79107279fb86c82b7f82f99ca1a4a30de8",
+  "git_head": "98bafe2fee56b1eb68f146cbdefa5bee4a959656",
   "tracking_issue": "Homebrew/homebrew-core#278366",
   "staging_branch": "openssl-4-migration-staging",
   "staged_depths": {
@@ -241,6 +241,7 @@
         "libgit2",
         "libgit2@1.7",
         "libgit2@1.8",
+        "libgit2@1.9",
         "libjwt",
         "libks",
         "libmsquic",
@@ -601,7 +602,6 @@
         "karchive",
         "kcov",
         "kea",
-        "keydb",
         "kmod",
         "komac",
         "kty",
@@ -630,6 +630,7 @@
         "libgit2",
         "libgit2@1.7",
         "libgit2@1.8",
+        "libgit2@1.9",
         "libjwt",
         "libks",
         "libmsquic",
@@ -806,7 +807,6 @@
         "proxelar",
         "proxygen",
         "proxytunnel",
-        "prr",
         "pulseaudio",
         "pup",
         "pure-ftpd",
@@ -1080,7 +1080,7 @@
       ],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -1651,11 +1651,10 @@
         "libgit2",
         "libgit2@1.7",
         "libgit2@1.8",
+        "libgit2@1.9",
         "lux-cli",
         "nmap",
         "pgbackrest",
-        "projectable",
-        "prr",
         "rust",
         "sapling",
         "sheldon",
@@ -1800,6 +1799,7 @@
         "libgit2",
         "libgit2@1.7",
         "libgit2@1.8",
+        "libgit2@1.9",
         "librefang",
         "librespot",
         "llama.cpp",
@@ -1858,7 +1858,6 @@
         "proton-pass-cli",
         "prowler",
         "proxelar",
-        "prr",
         "pup",
         "pushpin",
         "pydantic-ai-pax",
@@ -2739,7 +2738,7 @@
         "cmake",
         "coreutils",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pipewire",
         "pulseaudio",
@@ -2991,7 +2990,7 @@
       ],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -3275,7 +3274,7 @@
         "ruby"
       ],
       "dependencies": [
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "llvm",
         "openssl@4",
@@ -3283,7 +3282,7 @@
         "sqlite"
       ],
       "openssl_formula_dependencies": [
-        "libgit2",
+        "libgit2@1.9",
         "libssh2"
       ],
       "openssl_formula_dependents": [
@@ -3418,7 +3417,6 @@
         "proton-pass-cli",
         "prowler",
         "proxelar",
-        "prr",
         "pup",
         "pushpin",
         "pydantic-ai-pax",
@@ -3494,7 +3492,7 @@
       ],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15"
       ],
@@ -3672,7 +3670,6 @@
         "proton-pass-cli",
         "prowler",
         "proxelar",
-        "prr",
         "pup",
         "pushpin",
         "pydantic-ai-pax",
@@ -3956,13 +3953,13 @@
       "dependencies": [
         "pkgconf",
         "rust",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "openssl@4",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "rust"
       ],
@@ -3971,7 +3968,7 @@
       ],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -4039,7 +4036,7 @@
       ],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.14",
         "python@3.15",
@@ -4122,7 +4119,6 @@
         "zstd",
         "minizip",
         "uriparser",
-        "util-linux",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
@@ -4143,7 +4139,7 @@
         "coreutils",
         "grpc",
         "krb5",
-        "libgit2",
+        "libgit2@1.9",
         "libpq",
         "libssh2",
         "python@3.14",
@@ -4261,7 +4257,7 @@
       ],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -4410,7 +4406,7 @@
         "coreutils",
         "ffmpeg",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libshout",
         "libssh2",
         "pipewire",
@@ -4654,12 +4650,11 @@
       ]
     },
     {
-      "name": "libgit2",
-      "path": "Formula/lib/libgit2.rb",
+      "name": "libgit2@1.9",
+      "path": "Formula/lib/libgit2@1.9.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://libgit2.org/",
       "source_url": "https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.8.tar.gz",
-      "head_url": "https://github.com/libgit2/libgit2.git",
       "upstream_provider": "github",
       "upstream_repo": "libgit2/libgit2",
       "depth": null,
@@ -4690,28 +4685,18 @@
         "libssh2"
       ],
       "openssl_formula_dependents": [
-        "aoe",
         "cargo-c",
         "cargo-clone",
         "cargo-outdated",
         "cargo-udeps",
-        "cargo-update",
-        "fw",
-        "git-series",
         "git-xet",
         "gitlogue",
         "gittype",
         "gitui",
         "julia",
         "lux-cli",
-        "nushell",
-        "projectable",
-        "prr",
         "rust",
         "sem-cli",
-        "sheldon",
-        "toml-bombadil",
-        "weave",
         "yek"
       ],
       "transitive_openssl_formula_dependencies": [
@@ -4893,7 +4878,6 @@
         "proton-pass-cli",
         "prowler",
         "proxelar",
-        "prr",
         "pup",
         "pushpin",
         "pydantic-ai-pax",
@@ -5641,7 +5625,6 @@
         "prowler",
         "proxelar",
         "proxytunnel",
-        "prr",
         "pulseaudio",
         "pup",
         "pure-ftpd",
@@ -6045,7 +6028,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -6131,7 +6114,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "crystal",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -6193,7 +6176,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "krb5",
-        "libgit2",
+        "libgit2@1.9",
         "libssh",
         "libssh2",
         "python@3.12",
@@ -6231,7 +6214,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh",
         "libssh2",
         "python@3.13",
@@ -6245,7 +6228,7 @@
       "path": "Formula/a/aoe.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/agent-of-empires/agent-of-empires",
-      "source_url": "https://github.com/agent-of-empires/agent-of-empires/archive/refs/tags/v1.30.0.tar.gz",
+      "source_url": "https://github.com/agent-of-empires/agent-of-empires/archive/refs/tags/v1.31.0.tar.gz",
       "head_url": "https://github.com/agent-of-empires/agent-of-empires.git",
       "upstream_provider": "github",
       "upstream_repo": "agent-of-empires/agent-of-empires",
@@ -6271,6 +6254,7 @@
         "cmake",
         "libevent",
         "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "node",
         "python@3.15",
@@ -6357,7 +6341,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -6407,7 +6391,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -6449,7 +6433,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -6544,7 +6528,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -6574,7 +6558,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -6602,7 +6586,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -6614,7 +6598,7 @@
       "path": "Formula/a/atuin.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://atuin.sh/",
-      "source_url": "https://github.com/atuinsh/atuin/releases/download/v18.29.0/source.tar.gz",
+      "source_url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/source.tar.gz",
       "head_url": "https://github.com/atuinsh/atuin.git",
       "upstream_provider": "github",
       "upstream_repo": "atuinsh/atuin",
@@ -6633,7 +6617,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -6645,7 +6629,7 @@
       "path": "Formula/a/atuin-server.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://atuin.sh",
-      "source_url": "https://github.com/atuinsh/atuin/releases/download/v18.29.0/source.tar.gz",
+      "source_url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/source.tar.gz",
       "head_url": "https://github.com/atuinsh/atuin.git",
       "upstream_provider": "github",
       "upstream_repo": "atuinsh/atuin",
@@ -6664,7 +6648,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -6694,7 +6678,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -6882,7 +6866,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "cryptography",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.14",
         "python@3.15",
@@ -7035,7 +7019,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.14",
         "python@3.15",
@@ -7068,7 +7052,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7181,7 +7165,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.14",
         "python@3.15",
@@ -7263,7 +7247,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7323,7 +7307,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7379,7 +7363,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7443,7 +7427,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7465,20 +7449,20 @@
       "dependencies": [
         "pkgconf",
         "rust",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "openssl@4",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "rust"
       ],
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7507,7 +7491,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7538,7 +7522,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7566,7 +7550,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7588,18 +7572,18 @@
       "dependencies": [
         "pkgconf",
         "rust",
-        "libgit2",
+        "libgit2@1.9",
         "openssl@4",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
-        "libgit2",
+        "libgit2@1.9",
         "rust"
       ],
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7629,7 +7613,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7650,20 +7634,20 @@
       "dependencies": [
         "pkgconf",
         "rust",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "openssl@4",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "rust"
       ],
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7699,6 +7683,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7774,7 +7759,7 @@
         "cmake",
         "cpp-httplib",
         "hiredis",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -7883,7 +7868,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -7986,7 +7971,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -8017,7 +8002,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -8160,7 +8145,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -8191,7 +8176,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -8221,7 +8206,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -8251,7 +8236,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -8302,7 +8287,7 @@
         "coreutils",
         "ffmpeg",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "minizip-ng",
         "pipewire",
@@ -8425,7 +8410,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -8460,7 +8445,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "erlang",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -8605,7 +8590,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -8650,7 +8635,7 @@
         "cmake",
         "coreutils",
         "curl",
-        "libgit2",
+        "libgit2@1.9",
         "libngtcp2",
         "libssh2",
         "python@3.15",
@@ -8692,7 +8677,7 @@
       ],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -8733,7 +8718,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "crystal",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -8951,7 +8936,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "cryptography",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.14",
         "python@3.15",
@@ -8983,7 +8968,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -9046,7 +9031,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -9115,7 +9100,7 @@
         "cmake",
         "crystal",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -9150,7 +9135,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "node",
         "python@3.15",
@@ -9181,7 +9166,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -9214,7 +9199,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -9271,7 +9256,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -9384,7 +9369,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -9588,7 +9573,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -9647,7 +9632,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -9723,7 +9708,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -9830,7 +9815,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -9929,7 +9914,7 @@
         "ffmpeg",
         "gstreamer",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libshout",
         "libssh2",
         "pipewire",
@@ -9981,7 +9966,7 @@
         "erlang",
         "erlang@27",
         "krb5",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -10047,7 +10032,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -10081,7 +10066,7 @@
         "cmake",
         "erlang",
         "erlang@27",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -10122,7 +10107,7 @@
         "coreutils",
         "erlang@26",
         "freetds",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -10160,7 +10145,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -10210,7 +10195,7 @@
       ],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -10241,7 +10226,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -10273,7 +10258,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -10411,7 +10396,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -10465,7 +10450,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "erlang",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -10496,7 +10481,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -10576,7 +10561,7 @@
       "path": "Formula/f/fastlane.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://fastlane.tools",
-      "source_url": "https://github.com/fastlane/fastlane/archive/refs/tags/2.243.0.tar.gz",
+      "source_url": "https://github.com/fastlane/fastlane/archive/refs/tags/2.243.1.tar.gz",
       "head_url": "https://github.com/fastlane/fastlane.git",
       "upstream_provider": "github",
       "upstream_repo": "fastlane/fastlane",
@@ -10594,7 +10579,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -10749,7 +10734,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -10780,7 +10765,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -10809,7 +10794,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -10881,7 +10866,7 @@
         "cmake",
         "coreutils",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pipewire",
         "pulseaudio",
@@ -10927,7 +10912,7 @@
         "cmake",
         "coreutils",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pipewire",
         "pulseaudio",
@@ -10960,7 +10945,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -10989,7 +10974,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -11019,7 +11004,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -11141,7 +11126,7 @@
       "path": "Formula/f/fnox.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://fnox.jdx.dev/",
-      "source_url": "https://github.com/jdx/fnox/archive/refs/tags/v1.57.0.tar.gz",
+      "source_url": "https://github.com/jdx/fnox/archive/refs/tags/v1.58.0.tar.gz",
       "head_url": "https://github.com/jdx/fnox.git",
       "upstream_provider": "github",
       "upstream_repo": "jdx/fnox",
@@ -11168,7 +11153,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "node",
         "python@3.15",
@@ -11211,7 +11196,7 @@
         "coreutils",
         "cryptography",
         "curl",
-        "libgit2",
+        "libgit2@1.9",
         "libngtcp2",
         "libssh2",
         "python@3.14",
@@ -11244,7 +11229,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -11389,7 +11374,7 @@
         "krb5",
         "libevent",
         "libfido2",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pipewire",
         "pulseaudio",
@@ -11468,7 +11453,7 @@
       "path": "Formula/f/fw.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/brocode/fw",
-      "source_url": "https://github.com/brocode/fw/archive/refs/tags/v2.21.0.tar.gz",
+      "source_url": "https://github.com/brocode/fw/archive/refs/tags/v2.22.0.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "brocode/fw",
       "depth": null,
@@ -11490,6 +11475,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -11643,7 +11629,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -11701,7 +11687,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -11735,7 +11721,7 @@
         "coreutils",
         "ffmpeg",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pipewire",
         "pulseaudio",
@@ -11832,7 +11818,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "cryptography",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.14",
         "python@3.15",
@@ -11913,6 +11899,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -11944,7 +11931,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -11966,20 +11953,20 @@
         "pkgconf",
         "rust",
         "git-lfs",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "openssl@4",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "rust"
       ],
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -12003,17 +11990,17 @@
         "openssl@4",
         "pkgconf",
         "rust",
-        "libgit2",
+        "libgit2@1.9",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
-        "libgit2",
+        "libgit2@1.9",
         "rust"
       ],
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -12043,7 +12030,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -12066,17 +12053,17 @@
         "openssl@4",
         "pkgconf",
         "rust",
-        "libgit2",
+        "libgit2@1.9",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
-        "libgit2",
+        "libgit2@1.9",
         "rust"
       ],
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -12098,20 +12085,20 @@
       "dependencies": [
         "pkgconf",
         "rust",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "openssl@4",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "rust"
       ],
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -12313,7 +12300,7 @@
         "coreutils",
         "ffmpeg",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pipewire",
         "pulseaudio",
@@ -12346,7 +12333,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -12640,7 +12627,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -12672,7 +12659,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -12701,7 +12688,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -12850,7 +12837,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -12912,7 +12899,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -12965,7 +12952,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -13044,7 +13031,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -13170,7 +13157,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -13200,7 +13187,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -13398,7 +13385,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -13498,7 +13485,7 @@
         "gcc",
         "gmp",
         "libblastrampoline",
-        "libgit2",
+        "libgit2@1.9",
         "libnghttp2",
         "libssh2",
         "mpfr",
@@ -13518,7 +13505,7 @@
       "openssl_formula_dependencies": [
         "cmake",
         "curl",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2"
       ],
       "openssl_formula_dependents": [],
@@ -13526,7 +13513,7 @@
         "cmake",
         "coreutils",
         "curl",
-        "libgit2",
+        "libgit2@1.9",
         "libngtcp2",
         "libssh2",
         "python@3.15",
@@ -13557,7 +13544,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -13677,13 +13664,11 @@
       "dependencies": [
         "pkgconf",
         "openssl@4",
-        "util-linux"
+        "libuuid"
       ],
       "openssl_formula_dependencies": [],
       "openssl_formula_dependents": [],
-      "transitive_openssl_formula_dependencies": [
-        "cmake"
-      ],
+      "transitive_openssl_formula_dependencies": [],
       "transitive_openssl_formula_dependents": []
     },
     {
@@ -13737,7 +13722,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -13788,7 +13773,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -13845,7 +13830,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -13875,7 +13860,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -13915,7 +13900,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "node",
         "python@3.15",
@@ -13988,7 +13973,7 @@
         "cmake",
         "coreutils",
         "curl",
-        "libgit2",
+        "libgit2@1.9",
         "libngtcp2",
         "libssh2",
         "python@3.15",
@@ -14002,7 +13987,7 @@
       "path": "Formula/l/lavinmq.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://lavinmq.com",
-      "source_url": "https://github.com/cloudamqp/lavinmq/archive/refs/tags/v2.12.1.tar.gz",
+      "source_url": "https://github.com/cloudamqp/lavinmq/archive/refs/tags/v2.12.2.tar.gz",
       "head_url": "https://github.com/cloudamqp/lavinmq.git",
       "upstream_provider": "github",
       "upstream_repo": "cloudamqp/lavinmq",
@@ -14028,7 +14013,7 @@
         "cmake",
         "coreutils",
         "crystal",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -14166,7 +14151,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -14196,7 +14181,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -14231,7 +14216,7 @@
         "cmake",
         "coreutils",
         "krb5",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -14504,6 +14489,58 @@
       "transitive_openssl_formula_dependents": []
     },
     {
+      "name": "libgit2",
+      "path": "Formula/lib/libgit2.rb",
+      "openssl_dependency": "openssl@4",
+      "homepage": "https://libgit2.org/",
+      "source_url": "https://github.com/libgit2/libgit2/archive/refs/tags/v2.0.0.tar.gz",
+      "head_url": "https://github.com/libgit2/libgit2.git",
+      "upstream_provider": "github",
+      "upstream_repo": "libgit2/libgit2",
+      "depth": null,
+      "target_branch": "main",
+      "staging_required_by": [],
+      "dependencies": [
+        "cmake",
+        "pkgconf",
+        "libssh2",
+        "llhttp",
+        "openssl@4",
+        "pcre2",
+        "zlib-ng-compat"
+      ],
+      "openssl_formula_dependencies": [
+        "cmake",
+        "libssh2"
+      ],
+      "openssl_formula_dependents": [
+        "aoe",
+        "cargo-update",
+        "fw",
+        "git-series",
+        "nushell",
+        "projectable",
+        "sheldon",
+        "toml-bombadil",
+        "weave"
+      ],
+      "transitive_openssl_formula_dependencies": [
+        "cmake",
+        "libssh2"
+      ],
+      "transitive_openssl_formula_dependents": [
+        "aoe",
+        "cargo-update",
+        "fw",
+        "git-series",
+        "nushell",
+        "projectable",
+        "sheldon",
+        "toml-bombadil",
+        "weave"
+      ]
+    },
+    {
       "name": "libgit2@1.7",
       "path": "Formula/lib/libgit2@1.7.rb",
       "openssl_dependency": "openssl@3",
@@ -14637,7 +14674,7 @@
         "cmake",
         "pkgconf",
         "openssl@4",
-        "util-linux"
+        "libuuid"
       ],
       "openssl_formula_dependencies": [
         "cmake"
@@ -14930,7 +14967,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -14961,7 +14998,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -15073,7 +15110,7 @@
       "path": "Formula/lib/libtorrent-rakshasa.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/rakshasa/libtorrent",
-      "source_url": "https://github.com/rakshasa/libtorrent/archive/refs/tags/v0.16.32.tar.gz",
+      "source_url": "https://github.com/rakshasa/libtorrent/archive/refs/tags/v0.16.33.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "rakshasa/libtorrent",
       "depth": null,
@@ -15387,7 +15424,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "node",
         "python@3.15",
@@ -15473,14 +15510,14 @@
         "pkgconf",
         "rust",
         "gpgme",
-        "libgit2",
+        "libgit2@1.9",
         "libgpg-error",
         "libssh2",
         "openssl@4",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "rust"
       ],
@@ -15489,7 +15526,7 @@
         "cargo-c",
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -15544,7 +15581,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -15575,7 +15612,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby@4.0",
@@ -15710,7 +15747,7 @@
         "gdal",
         "grpc",
         "krb5",
-        "libgit2",
+        "libgit2@1.9",
         "libpq",
         "libssh2",
         "python@3.14",
@@ -16022,7 +16059,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -16079,7 +16116,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -16138,7 +16175,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -16293,7 +16330,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rpm",
@@ -16386,7 +16423,7 @@
       "path": "Formula/m/mise.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://mise.jdx.dev/",
-      "source_url": "https://github.com/jdx/mise/archive/refs/tags/v2026.12.21.tar.gz",
+      "source_url": "https://github.com/jdx/mise/archive/refs/tags/v2026.12.22.tar.gz",
       "head_url": "https://github.com/jdx/mise.git",
       "upstream_provider": "github",
       "upstream_repo": "jdx/mise",
@@ -16407,7 +16444,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -16456,7 +16493,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -16485,7 +16522,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -16710,7 +16747,7 @@
         "cargo-c",
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -16744,7 +16781,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -16850,7 +16887,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -16902,7 +16939,7 @@
         "coreutils",
         "ffmpeg",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pipewire",
         "pulseaudio",
@@ -16944,7 +16981,7 @@
         "cargo-c",
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -17454,7 +17491,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pulseaudio",
         "python@3.15",
@@ -17490,7 +17527,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -17535,7 +17572,7 @@
         "cargo-c",
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.14",
         "python@3.15",
@@ -17577,7 +17614,7 @@
       "path": "Formula/n/netdata.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://www.netdata.cloud/",
-      "source_url": "https://github.com/netdata/netdata/releases/download/v2.13.1/netdata-v2.13.1.tar.gz",
+      "source_url": "https://github.com/netdata/netdata/releases/download/v2.13.2/netdata-v2.13.2.tar.gz",
       "upstream_provider": "github",
       "upstream_repo": "netdata/netdata",
       "depth": null,
@@ -17621,7 +17658,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -18019,7 +18056,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "crystal",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -18071,7 +18108,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -18254,6 +18291,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -18403,7 +18441,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -18433,7 +18471,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -18463,7 +18501,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -18500,7 +18538,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "cryptography",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.14",
         "python@3.15",
@@ -18559,7 +18597,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -18595,7 +18633,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -18847,7 +18885,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -18876,7 +18914,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -18967,7 +19005,7 @@
         "cargo-c",
         "cmake",
         "cryptography",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.14",
         "python@3.15",
@@ -19076,7 +19114,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "node",
         "python@3.15",
@@ -19137,7 +19175,7 @@
         "gdal",
         "grpc",
         "krb5",
-        "libgit2",
+        "libgit2@1.9",
         "libngtcp2",
         "libpq",
         "libssh2",
@@ -19205,7 +19243,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -19923,7 +19961,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -19997,7 +20035,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -20029,7 +20067,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -20151,7 +20189,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -20192,7 +20230,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.14",
         "python@3.15",
@@ -20470,22 +20508,21 @@
       "target_branch": "main",
       "staging_required_by": [],
       "dependencies": [
+        "openssl@4",
         "pkgconf",
         "rust",
         "libgit2",
-        "libssh2",
-        "openssl@4",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
         "libgit2",
-        "libssh2",
         "rust"
       ],
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -20516,7 +20553,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -20545,7 +20582,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -20589,7 +20626,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.13",
         "python@3.15",
@@ -20623,7 +20660,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -20700,41 +20737,6 @@
       "transitive_openssl_formula_dependents": []
     },
     {
-      "name": "prr",
-      "path": "Formula/p/prr.rb",
-      "openssl_dependency": "openssl@4",
-      "homepage": "https://github.com/danobi/prr",
-      "source_url": "https://github.com/danobi/prr/archive/refs/tags/v0.21.0.tar.gz",
-      "head_url": "https://github.com/danobi/prr.git",
-      "upstream_provider": "github",
-      "upstream_repo": "danobi/prr",
-      "depth": null,
-      "target_branch": "main",
-      "staging_required_by": [],
-      "dependencies": [
-        "pkgconf",
-        "rust",
-        "libgit2",
-        "libssh2",
-        "openssl@4",
-        "zlib-ng-compat"
-      ],
-      "openssl_formula_dependencies": [
-        "libgit2",
-        "libssh2",
-        "rust"
-      ],
-      "openssl_formula_dependents": [],
-      "transitive_openssl_formula_dependencies": [
-        "cmake",
-        "libgit2",
-        "libssh2",
-        "python@3.15",
-        "rust"
-      ],
-      "transitive_openssl_formula_dependents": []
-    },
-    {
       "name": "pup",
       "path": "Formula/p/pup.rb",
       "openssl_dependency": "openssl@4",
@@ -20757,7 +20759,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -20818,7 +20820,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "qtbase",
@@ -20856,7 +20858,7 @@
       "path": "Formula/p/pydantic-ai-pax.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://pydantic.dev/docs/ai/pax/",
-      "source_url": "https://files.pythonhosted.org/packages/65/95/b70c3ee039b878fb4dea056b44e1c3b22c3d240c9de404f7c6949f051035/pydantic_ai_pax-1.0.0.tar.gz",
+      "source_url": "https://files.pythonhosted.org/packages/61/c2/e7733ce83b0d64d592d58cc66a54834021638833eaedb5a3b2aeb53d9fa1/pydantic_ai_pax-1.1.0.tar.gz",
       "upstream_provider": "python",
       "depth": null,
       "target_branch": "main",
@@ -20884,7 +20886,7 @@
         "cargo-c",
         "cmake",
         "cryptography",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.14",
         "python@3.15",
@@ -21168,7 +21170,7 @@
         "cargo-c",
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pkcs11-helper",
         "python@3.15",
@@ -21207,7 +21209,7 @@
         "cmake",
         "coreutils",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pipewire",
         "pulseaudio",
@@ -21246,7 +21248,7 @@
         "cmake",
         "coreutils",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pipewire",
         "pulseaudio",
@@ -21342,7 +21344,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -21382,13 +21384,13 @@
         "harfbuzz",
         "icu4c@78",
         "libdrm",
+        "libglvnd",
         "libice",
         "libsm",
         "libx11",
         "libxcb",
         "libxcomposite",
         "libxkbcommon",
-        "mesa",
         "pulseaudio",
         "sdl2-compat",
         "systemd",
@@ -21408,7 +21410,7 @@
         "cmake",
         "coreutils",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pipewire",
         "pulseaudio",
@@ -21504,7 +21506,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -21564,7 +21566,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -21594,7 +21596,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -21624,7 +21626,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -21661,7 +21663,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.14",
         "python@3.15",
@@ -21778,7 +21780,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -21888,7 +21890,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -21984,7 +21986,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -22017,7 +22019,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -22062,7 +22064,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "libzip",
         "python@3.15",
@@ -22140,7 +22142,7 @@
         "davix",
         "krb5",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "libzip",
         "python@3.14",
@@ -22224,7 +22226,7 @@
       ],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -22260,7 +22262,7 @@
         "cmake",
         "coreutils",
         "curl",
-        "libgit2",
+        "libgit2@1.9",
         "libngtcp2",
         "libssh2",
         "python@3.15",
@@ -22295,7 +22297,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "node",
         "python@3.15",
@@ -22326,7 +22328,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -22504,7 +22506,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -22535,7 +22537,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -22566,7 +22568,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -22598,7 +22600,7 @@
       ],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -22631,7 +22633,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -22661,7 +22663,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -22825,7 +22827,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "node",
         "python@3.13",
@@ -22856,7 +22858,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -22909,7 +22911,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -22950,7 +22952,7 @@
         "coreutils",
         "ffmpeg",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pipewire",
         "pulseaudio",
@@ -22984,7 +22986,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -23028,18 +23030,18 @@
       "dependencies": [
         "pkgconf",
         "rust",
-        "libgit2",
+        "libgit2@1.9",
         "openssl@4",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
-        "libgit2",
+        "libgit2@1.9",
         "rust"
       ],
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -23072,7 +23074,7 @@
       "transitive_openssl_formula_dependencies": [
         "capnp",
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -23105,7 +23107,7 @@
       "transitive_openssl_formula_dependencies": [
         "capnp",
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -23137,7 +23139,7 @@
       ],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -23175,7 +23177,7 @@
         "cmake",
         "cryptography",
         "krb5",
-        "libgit2",
+        "libgit2@1.9",
         "libpq",
         "libssh2",
         "python@3.14",
@@ -23208,7 +23210,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -23250,7 +23252,7 @@
         "coreutils",
         "ffmpeg",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pipewire",
         "pulseaudio",
@@ -23289,6 +23291,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -23403,7 +23406,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "cryptography",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.14",
         "python@3.15",
@@ -23448,7 +23451,7 @@
         "cargo-c",
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -23714,7 +23717,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -23743,7 +23746,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -23853,7 +23856,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -23919,7 +23922,7 @@
         "gstreamer",
         "krb5",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libshout",
         "libssh2",
         "pipewire",
@@ -23973,7 +23976,7 @@
         "ffmpeg",
         "gstreamer",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libshout",
         "libssh2",
         "pipewire",
@@ -24032,7 +24035,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -24068,7 +24071,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pulseaudio",
         "python@3.15",
@@ -24102,7 +24105,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -24133,7 +24136,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -24213,7 +24216,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -24263,7 +24266,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -24549,7 +24552,7 @@
         "cargo-c",
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -24661,7 +24664,7 @@
         "cmake",
         "grpc",
         "hiredis",
-        "libgit2",
+        "libgit2@1.9",
         "libpaho-mqtt",
         "librdkafka",
         "libssh2",
@@ -24697,7 +24700,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -24888,7 +24891,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -24919,7 +24922,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -24954,7 +24957,7 @@
         "cmake",
         "coreutils",
         "krb5",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -24988,7 +24991,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "erlang",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "node",
         "python@3.15",
@@ -25077,7 +25080,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "krb5",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "libzip",
         "python@3.15",
@@ -25107,7 +25110,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -25126,6 +25129,7 @@
       "target_branch": "main",
       "staging_required_by": [],
       "dependencies": [
+        "bc",
         "cmake",
         "boost",
         "libevent",
@@ -25168,7 +25172,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -25257,7 +25261,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -25287,7 +25291,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -25346,6 +25350,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -25461,7 +25466,7 @@
       "path": "Formula/t/trealla-prolog.rb",
       "openssl_dependency": "openssl@4",
       "homepage": "https://github.com/trealla-prolog/trealla-prolog",
-      "source_url": "https://github.com/trealla-prolog/trealla-prolog/archive/refs/tags/v4.2.12.tar.gz",
+      "source_url": "https://github.com/trealla-prolog/trealla-prolog/archive/refs/tags/v4.2.13.tar.gz",
       "head_url": "https://github.com/trealla-prolog/trealla-prolog.git",
       "upstream_provider": "github",
       "upstream_repo": "trealla-prolog/trealla-prolog",
@@ -25499,7 +25504,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -25543,7 +25548,7 @@
         "cmake",
         "coreutils",
         "curl",
-        "libgit2",
+        "libgit2@1.9",
         "libngtcp2",
         "libssh2",
         "python@3.15",
@@ -25636,7 +25641,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -25666,7 +25671,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -25696,7 +25701,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -25909,7 +25914,7 @@
       "transitive_openssl_formula_dependencies": [
         "cargo-c",
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -25944,7 +25949,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -26091,7 +26096,7 @@
         "coreutils",
         "ffmpeg",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "pipewire",
         "pulseaudio",
@@ -26126,7 +26131,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "ruby",
@@ -26213,7 +26218,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -26313,7 +26318,7 @@
         "fizz",
         "folly",
         "libevent",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "mvfst",
         "python@3.15",
@@ -26375,6 +26380,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -26428,7 +26434,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -26479,7 +26485,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -26511,7 +26517,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -26541,7 +26547,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -26794,6 +26800,7 @@
         "dbus",
         "libdrm",
         "libepoxy",
+        "libglvnd",
         "libpciaccess",
         "libxcvt",
         "libxshmfence",
@@ -26807,7 +26814,7 @@
       "transitive_openssl_formula_dependencies": [
         "cmake",
         "coreutils",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust",
@@ -26941,20 +26948,20 @@
       "dependencies": [
         "pkgconf",
         "rust",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "openssl@4",
         "zlib-ng-compat"
       ],
       "openssl_formula_dependencies": [
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "rust"
       ],
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -26986,7 +26993,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
@@ -27107,7 +27114,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "node",
         "python@3.15",
@@ -27138,7 +27145,7 @@
       "openssl_formula_dependents": [],
       "transitive_openssl_formula_dependencies": [
         "cmake",
-        "libgit2",
+        "libgit2@1.9",
         "libssh2",
         "python@3.15",
         "rust"
